@@ -50,8 +50,8 @@ export function About() {
               <h2 ref={headingRef} className="heading-style-h2 text-foreground mb-8">
                 Experience <br /> Unmatched Luxury
               </h2>
-              <p ref={paraRef} className="text-base md:text-lg text-muted-foreground font-light mb-10 leading-relaxed max-w-xl">
-                Reflections on Rarotonga is a sister property to Rumours Luxury Villas in Muri Lagoon. We offer a more intimate, wellness-focused experience while maintaining the same exceptional standard of luxury and privacy that Rumours is known for.
+              <p ref={paraRef} className="text-base md:text-lg text-muted-foreground font-light mb-10 leading-relaxed">
+                Reflections on Rarotonga is a sister property to Rumours Luxury Villas in Muri Lagoon. Our intimate, wellness-focused retreat offers the same exceptional luxury and privacy that defines the Rumours experience.
               </p>
               
               <div className="about_button-wrapper mb-8">
