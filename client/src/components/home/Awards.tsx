@@ -34,7 +34,7 @@ const awards = [
 
 export function Awards() {
   return (
-    <Section spacing="medium" className="section-awards bg-surface-alt border-t border-primary/10">
+    <Section spacing="medium" className="section-awards border-t border-primary/10 bg-[#f5f3ef]">
       <Container size="large">
         <div className="awards_header-wrapper text-center max-w-4xl mx-auto mb-16">
           <span className="text-xs uppercase tracking-widest text-primary mb-4 block">
