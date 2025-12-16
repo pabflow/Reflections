@@ -192,8 +192,8 @@ export function Navbar() {
           <p className="bold-nav__word flex items-center gap-2 justify-center md:justify-start">
             <MapPin className="w-4 h-4" /> Muri Beach, Rarotonga
           </p>
-          <a href="mailto:info@rumours-rarotonga.com" className="bold-nav__word hover:text-white transition-colors">
-            info@rumours-rarotonga.com
+          <a href="mailto:info@reflectionsonrarotonga.com" className="bold-nav__word hover:text-white transition-colors">
+            info@reflectionsonrarotonga.com
           </a>
         </div>
       </div>

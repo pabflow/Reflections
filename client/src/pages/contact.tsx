@@ -75,8 +75,8 @@ export default function Contact() {
                         <a href="tel:+61404253520" className="text-lg text-muted-foreground hover:text-primary transition-colors font-light">
                           +61 404 253 520
                         </a>
-                        <a href="mailto:info@rumours-rarotonga.com" className="text-base text-muted-foreground hover:text-primary transition-colors font-light mt-1">
-                          info@rumours-rarotonga.com
+                        <a href="mailto:info@reflectionsonrarotonga.com" className="text-base text-muted-foreground hover:text-primary transition-colors font-light mt-1">
+                          info@reflectionsonrarotonga.com
                         </a>
                       </div>
                     </div>
@@ -93,8 +93,8 @@ export default function Contact() {
                         <a href="tel:+68258645" className="text-lg text-muted-foreground hover:text-primary transition-colors font-light">
                           +682 58645
                         </a>
-                        <a href="mailto:spa@rumours-rarotonga.com" className="text-base text-muted-foreground hover:text-primary transition-colors font-light mt-1">
-                          spa@rumours-rarotonga.com
+                        <a href="mailto:spa@reflectionsonrarotonga.com" className="text-base text-muted-foreground hover:text-primary transition-colors font-light mt-1">
+                          spa@reflectionsonrarotonga.com
                         </a>
                       </div>
                     </div>

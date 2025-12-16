@@ -66,7 +66,7 @@ export function Footer() {
                         <div className="text-sm text-hero-foreground/70 space-y-4 w-full">
                              <div className="w-full flex flex-col">
                                 <span className="text-hero-foreground/70 text-xs uppercase tracking-wider mb-1">Villa Reservations</span>
-                                <a href="mailto:info@rumours-rarotonga.com" className="hover:text-hero-foreground transition-colors block truncate" title="info@rumours-rarotonga.com">info@rumours-rarotonga.com</a>
+                                <a href="mailto:info@reflectionsonrarotonga.com" className="hover:text-hero-foreground transition-colors block truncate" title="info@reflectionsonrarotonga.com">info@reflectionsonrarotonga.com</a>
                              </div>
                              <div className="w-full flex flex-col">
                                 <span className="text-hero-foreground/70 text-xs uppercase tracking-wider mb-1">Waterfall Spa</span>
