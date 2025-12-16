@@ -61,9 +61,9 @@ function VillaCard({ villa }: { villa: any }) {
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20 opacity-90 group-hover:opacity-100 transition-opacity duration-500" />
       </div>
 
-      {/* Content Overlay - Clean, Minimal, Premium */}
-      <div className="relative z-10 h-full flex flex-col justify-end p-6 md:p-8">
-        <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 ease-out">
+      {/* Content Overlay - Always at bottom */}
+      <div className="absolute bottom-0 left-0 right-0 z-10 p-6 md:p-8">
+        <div>
             {/* Decorative Line */}
             <div className="w-12 h-[1px] bg-hero-foreground/50 mb-4 group-hover:w-20 transition-all duration-500" />
             
@@ -71,21 +71,15 @@ function VillaCard({ villa }: { villa: any }) {
                 {villa.name}
             </h3>
             
-            {/* Description - Hidden initially, reveals smoothly on hover */}
-            <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-[grid-template-rows] duration-500 ease-in-out">
-                <div className="overflow-hidden">
-                    <p className="text-sm text-hero-foreground/70 mb-4 font-light pt-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
-                        {villa.short_description}
-                    </p>
-                </div>
-            </div>
+            <p className="text-sm text-hero-foreground/70 mb-4 font-light max-w-xl">
+                {villa.short_description}
+            </p>
 
-            <div className="flex items-center justify-between mt-2 pt-4 border-t border-hero-foreground/10">
+            <div className="flex items-center justify-between pt-4 border-t border-hero-foreground/10">
                 <p className="text-xs uppercase tracking-widest text-hero-foreground/80">
                     from NZ ${villa.price}
                 </p>
-                {/* Arrow Icon that slides in */}
-                <div className="opacity-0 -translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-500 delay-200 text-hero-foreground">
+                <div className="text-hero-foreground">
                     <MoveRight className="w-5 h-5" />
                 </div>
             </div>
