@@ -61,16 +61,7 @@ export function VillasPreview() {
             </motion.p>
           </div>
           
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-          >
-            <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-white uppercase tracking-widest px-8 py-6">
-              View All Villas
-            </Button>
-          </motion.div>
-        </div>
+                  </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {villas.map((villa, index) => (

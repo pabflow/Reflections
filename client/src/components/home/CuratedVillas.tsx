@@ -23,15 +23,9 @@ export function CuratedVillas() {
           </div>
           
           <div className="max-w-md text-right hidden md:block">
-            <p className="text-style-body text-hero-foreground/60 font-light text-sm mb-6">
+            <p className="text-style-body text-hero-foreground/60 font-light text-sm">
               Step into a private retreat designed for absolute relaxation. Each villa blends luxury architecture with private pools, open-air spaces, and direct beach access—offering the perfect balance of privacy, romance, and world-class comfort.
             </p>
-            <StaggerButton 
-              text="View All Villas" 
-              href="/rumours-villas" 
-              variant="light" 
-              className="inline-flex"
-            />
           </div>
         </div>
 
@@ -42,15 +36,7 @@ export function CuratedVillas() {
           ))}
         </div>
         
-        <div className="mt-8 md:hidden flex justify-center">
-           <StaggerButton 
-              text="View All Villas" 
-              href="/rumours-villas" 
-              variant="light" 
-              className="w-full justify-center"
-            />
-        </div>
-      </Container>
+              </Container>
     </Section>
   );
 }
