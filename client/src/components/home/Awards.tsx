@@ -43,12 +43,7 @@ export function Awards() {
           <h2 className="heading-style-h3 text-foreground mb-6">
             Awards & Recognition
           </h2>
-          <p className="text-style-body text-foreground/70 font-light">
-            Over the years, Rumours Luxury Villas has received numerous
-            international accolades for its excellence in hospitality, spa, and
-            luxury experiences. These awards reflect our unwavering commitment to
-            quality, detail, and exceptional service.
-          </p>
+          <p className="text-foreground/70 font-light ml-[129px] mr-[129px]">Reflections Luxury Villas & Waterfall Spa are rated within the top 1% of the Best of the Best for Luxury in the South Pacific!</p>
         </div>
 
         {/* Desktop: Grid layout */}
