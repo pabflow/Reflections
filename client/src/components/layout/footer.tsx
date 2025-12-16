@@ -12,8 +12,8 @@ export function Footer() {
           <div className="space-y-8">
             <Link href="/" className="block">
                <img 
-                 src="/attached_assets/logo.png" 
-                 alt="Rumours Luxury Villas" 
+                 src="/attached_assets/Ref-logo-trans-705x305_1765855260032.png" 
+                 alt="Reflections on Rarotonga" 
                  className="h-24 w-auto brightness-0 invert opacity-90 hover:opacity-100 transition-opacity"
                  loading="lazy"
                  decoding="async"

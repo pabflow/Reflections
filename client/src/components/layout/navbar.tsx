@@ -144,8 +144,8 @@ export function Navbar() {
       )}>
         <Link href="/" className="bold-nav-full__logo w-inline-block">
           <img 
-            src="/attached_assets/logo.png" 
-            alt="Rumours Luxury Villas" 
+            src="/attached_assets/Ref-logo-trans-705x305_1765855260032.png" 
+            alt="Reflections on Rarotonga" 
             className={cn("h-12 md:h-16 w-auto transition-all duration-300", getLogoClasses())} 
           />
         </Link>

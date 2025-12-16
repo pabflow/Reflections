@@ -71,8 +71,8 @@ export function Preloader() {
       <div className="relative z-10 flex flex-col items-center gap-8">
         <img 
           ref={logoRef}
-          src="/attached_assets/logo.png" 
-          alt="Rumours Luxury Villas" 
+          src="/attached_assets/Ref-logo-trans-705x305_1765855260032.png" 
+          alt="Reflections on Rarotonga" 
           className="h-24 md:h-32 w-auto brightness-0 opacity-60 object-contain"
         />
         
