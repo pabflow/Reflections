@@ -60,8 +60,8 @@ export function Hero() {
         className="hero_background-wrapper absolute inset-0 w-full h-full"
       >
         <img 
-          src="/attached_assets/Villa/reflections-image-15.webp"
-          alt="Reflections Luxury Villa"
+          src="/attached_assets/spa_1765857210136.webp"
+          alt="Spa wellness treatment"
           className="absolute inset-0 w-full h-full object-cover block"
           fetchPriority="high"
           decoding="sync"
