@@ -105,7 +105,6 @@ function SisterVillasCard() {
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent" />
       </div>
-
       {/* Content - Centered */}
       <div className="relative z-10 h-full flex flex-col items-center justify-center p-6 md:p-8 text-center">
         <div className="max-w-md">
@@ -116,9 +115,7 @@ function SisterVillasCard() {
             Want to see more?
           </h3>
           
-          <p className="text-sm text-hero-foreground/60 mb-8 font-light">
-            Discover our collection of luxury beachfront villas at Rumours Luxury Villas & Spa
-          </p>
+          <p className="text-sm text-hero-foreground/60 mb-8 font-light">Discover our collection of luxury villas at Rumours Luxury Villas</p>
 
           <StaggerButton 
             text="See More" 
@@ -128,7 +125,6 @@ function SisterVillasCard() {
           />
         </div>
       </div>
-      
-          </a>
+    </a>
   );
 }
