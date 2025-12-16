@@ -60,16 +60,16 @@ export function Hero() {
         className="hero_background-wrapper absolute inset-0 w-full h-full"
       >
         <img 
-          src="/attached_assets/Aerial-View-Island-Ocean_1764309249134.jpg"
-          alt="Aerial view of Rarotonga island and ocean"
+          src="/attached_assets/spa_1765857210136.webp"
+          alt="Relaxing spa massage treatment"
           className="absolute inset-0 w-full h-full object-cover block"
           fetchPriority="high"
           decoding="sync"
           width={1920}
           height={1080}
         />
-        {/* Overlay */}
-        <div className="hero_overlay absolute inset-0 bg-black/50" />
+        {/* Overlay with brand color tint */}
+        <div className="hero_overlay absolute inset-0 bg-[#3D4A3A]/70" />
       </div>
       {/* Content */}
       <div className="hero_content-wrapper relative h-full container-large padding-global flex flex-col justify-center items-start text-left z-10 pt-20">
