@@ -30,11 +30,11 @@ app.use((_req, res, next) => {
   res.setHeader('Permissions-Policy', 'geolocation=(), microphone=(), camera=()');
   res.setHeader('Content-Security-Policy', [
     "default-src 'self'",
-    "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com",
+    "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://fonts.googleapis.com https://www.googletagmanager.com https://www.google-analytics.com",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
     "font-src 'self' https://fonts.gstatic.com data:",
-    "img-src 'self' data: blob: https:",
-    "connect-src 'self' https://bookdirect.prenohq.com wss:",
+    "img-src 'self' data: blob: https: https://www.googletagmanager.com https://www.google-analytics.com",
+    "connect-src 'self' https://bookdirect.prenohq.com https://www.google-analytics.com https://analytics.google.com wss:",
     "frame-src 'self' https://www.youtube.com https://bookdirect.prenohq.com https://www.google.com https://maps.google.com",
     "media-src 'self' blob:"
   ].join('; '));

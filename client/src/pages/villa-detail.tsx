@@ -161,7 +161,7 @@ export default function VillaDetail() {
                 
                 {/* Title & Quick Stats */}
                 <div className="border-b border-border pb-8">
-                  <h1 className="heading-style-h2 mb-6">{villa.name}</h1>
+                  <h1 className="heading-style-h1 mb-6">{villa.name}</h1>
                   
                   <div className="flex flex-wrap gap-6 text-muted-foreground">
                     <div className="flex items-center gap-2">
