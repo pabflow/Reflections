@@ -6,6 +6,8 @@ import { Testimonials } from "@/components/home/Testimonials";
 import villasData from "@/cms/villas.json";
 import { useMaskRollOut, useWordsRotateIn, useLinesFadeIn } from "@/hooks/use-gsap-animations";
 
+import reflections_image_15 from "@assets/reflections-image-15.webp";
+
 interface VillasPageProps {
   category?: string;
 }
@@ -20,13 +22,12 @@ function VillaItem({ villa, index }: { villa: any, index: number }) {
       <div className="w-full lg:w-1/2">
         <div ref={imageRef} className="relative aspect-[4/3] overflow-hidden group rounded-sm">
           <img 
-            src={villa.thumbnail} 
+            src={reflections_image_15} 
             alt={villa.name} 
             className="w-full h-full object-cover scale-110 transition-transform duration-1000 ease-out group-hover:scale-125"
           />
         </div>
       </div>
-      
       <div className="w-full lg:w-1/2 space-y-8">
         <div className="space-y-4">
           <span className="text-primary uppercase tracking-[0.2em] text-xs font-medium block">
