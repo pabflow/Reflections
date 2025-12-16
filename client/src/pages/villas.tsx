@@ -62,7 +62,7 @@ export default function Villas({ category }: VillasPageProps) {
   return (
     <div className="bg-background">
       <PageHeader 
-        title="Our Villa"
+        title="Our Villas"
         subtitle="Luxury Accommodation"
         backgroundImage="/attached_assets/Villa/reflections-image-10.webp"
       />

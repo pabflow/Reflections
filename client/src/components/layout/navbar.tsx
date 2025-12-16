@@ -153,7 +153,7 @@ export function Navbar() {
         <div className="flex items-center gap-4 md:gap-6">
            <StaggerButton
              text="Book Now"
-             href="https://bookdirect.prenohq.com/inst/#home?propertyId=881IH4FWjMFAE8LFaziTCcqy51klgX1osiSqQycAr9F3gIDajUwNzAxMSI=&JDRN=Y"
+             href="https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y"
              variant={isOpen || isAnimating || !isScrolled ? "light" : "dark"}
              className="hidden md:flex text-xs px-6 py-3"
              target="_blank" 
