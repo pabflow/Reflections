@@ -87,10 +87,12 @@ export default function Promotions() {
               href="https://rumours-rarotonga.com" 
               target="_blank" 
               rel="noopener noreferrer"
+              className="inline-block"
             >
-              <StaggerButton variant="outline" className="border-deep-teal text-deep-teal hover:bg-deep-teal hover:text-white">
-                Visit Rumours Luxury Villas
-              </StaggerButton>
+              <StaggerButton 
+                text="Visit Rumours Luxury Villas" 
+                variant="dark"
+              />
             </a>
           </div>
         </Container>
