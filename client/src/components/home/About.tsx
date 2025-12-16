@@ -8,6 +8,8 @@ import { Section } from "@/components/layout/system/Section";
 import { useWordsRotateIn, useLinesFadeIn, useMaskRollOut } from "@/hooks/use-gsap-animations";
 import { StaggerButton } from "@/components/ui/stagger-button";
 
+import Spa_Waiting_Room from "@assets/Spa Waiting Room.jpg";
+
 function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
@@ -92,7 +94,7 @@ export function About() {
             <div className="relative w-full max-w-full aspect-[4/5] overflow-hidden rounded-sm">
               <div ref={imageContainerRef} className="w-full h-full relative overflow-hidden">
                  <img
-                  src="/attached_assets/Rumours-Fullscreen-Room-Overlooking-Sea_1764323450914.jpg"
+                  src={Spa_Waiting_Room}
                   alt="Rumours Luxury Interior with Ocean View"
                   className="w-full h-full object-cover scale-110"
                   loading="lazy"
