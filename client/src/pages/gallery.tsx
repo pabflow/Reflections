@@ -44,30 +44,21 @@ const tabs = [
 ];
 
 const villaImages = [
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum1.jpg",
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum2.jpg",
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum3.jpg",
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum4.jpg",
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum5.jpg",
-  "/attached_assets/beachfront-platinum/beachfront-villa-platinum6.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-4.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-5.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-6.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-7.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-9.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-2.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-3.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-4.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-5.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-6.jpg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-7.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-2.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-3.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-4.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-5.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-7.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-8.jpg"
+  "/attached_assets/Villa/reflections-image-1.webp",
+  "/attached_assets/Villa/reflections-image-2.webp",
+  "/attached_assets/Villa/reflections-image-3.webp",
+  "/attached_assets/Villa/reflections-image-4.webp",
+  "/attached_assets/Villa/reflections-image-5.webp",
+  "/attached_assets/Villa/reflections-image-6.webp",
+  "/attached_assets/Villa/reflections-image-7.webp",
+  "/attached_assets/Villa/reflections-image-8.webp",
+  "/attached_assets/Villa/reflections-image-9.webp",
+  "/attached_assets/Villa/reflections-image-10.webp",
+  "/attached_assets/Villa/reflections-image-11.webp",
+  "/attached_assets/Villa/reflections-image-12.webp",
+  "/attached_assets/Villa/reflections-image-13.webp",
+  "/attached_assets/Villa/reflections-image-14.webp",
+  "/attached_assets/Villa/reflections-image-15.webp"
 ];
 
 const spaImages = [
