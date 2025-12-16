@@ -23,7 +23,7 @@ export function Amenities() {
   const headingRef = useWordsRotateIn();
 
   return (
-    <Section spacing="large" className="section-amenities bg-surface-alt">
+    <Section spacing="large" className="section-amenities bg-[#f2f1f0]">
       <Container size="large">
         <div className="amenities_header-wrapper mb-16">
            <span className="text-xs uppercase tracking-widest text-primary mb-4 block font-medium">Amenities</span>
