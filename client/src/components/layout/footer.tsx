@@ -93,7 +93,7 @@ export function Footer() {
           <div className="space-y-6 text-left md:text-right">
             <span className="text-lg font-serif font-medium text-hero-foreground/90 tracking-wide border-b border-hero-foreground/10 pb-2 inline-block">Explore</span>
             <ul className="space-y-3 text-sm text-hero-foreground/70">
-              <li><Link href="/rumours-villas" className="hover:text-hero-foreground transition-colors">Our Villas</Link></li>
+              <li><Link href="/reflections-villas" className="hover:text-hero-foreground transition-colors">Our Villas</Link></li>
               <li><Link href="/promotions" className="hover:text-hero-foreground transition-colors">Promotions</Link></li>
               <li><Link href="/spa" className="hover:text-hero-foreground transition-colors">Spa & Wellness</Link></li>
               <li><Link href="/dining" className="hover:text-hero-foreground transition-colors">Dining</Link></li>

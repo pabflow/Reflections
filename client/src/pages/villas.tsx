@@ -64,7 +64,7 @@ export default function Villas({ category }: VillasPageProps) {
       <PageHeader 
         title="Our Villa"
         subtitle="Luxury Accommodation"
-        backgroundImage="/attached_assets/Villa/reflections-image-1.webp"
+        backgroundImage="/attached_assets/Villa/reflections-image-10.webp"
       />
       
       <Section className="py-32 lg:py-40">

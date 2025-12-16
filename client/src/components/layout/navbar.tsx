@@ -12,7 +12,7 @@ import { MapPin } from "lucide-react";
 const navItems = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about-us" },
-  { name: "Our Villas", href: "/rumours-villas" },
+  { name: "Our Villas", href: "/reflections-villas" },
   { name: "Spa & Wellness", href: "/spa" },
   { name: "Dining", href: "/dining" },
   { name: "Promotions", href: "/promotions" },
