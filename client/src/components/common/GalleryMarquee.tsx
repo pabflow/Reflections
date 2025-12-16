@@ -4,14 +4,19 @@ import { cn } from "@/lib/utils";
 
 const images = [
   "/attached_assets/Villa/reflections-image-1.webp",
+  "/attached_assets/Spa/Spa Waiting Room.jpg",
   "/attached_assets/Villa/reflections-image-2.webp",
   "/attached_assets/Villa/reflections-image-3.webp",
+  "/attached_assets/Spa/Couples Massage Spa.jpg",
   "/attached_assets/Villa/reflections-image-4.webp",
   "/attached_assets/Villa/reflections-image-5.webp",
+  "/attached_assets/Spa/Spa Woman Laying Down.jpg",
   "/attached_assets/Villa/reflections-image-6.webp",
   "/attached_assets/Villa/reflections-image-7.webp",
+  "/attached_assets/Spa/Spa Woman Waterfall.jpg",
   "/attached_assets/Villa/reflections-image-8.webp",
   "/attached_assets/Villa/reflections-image-9.webp",
+  "/attached_assets/Spa/spa_woman-with-hrocks-on-her-back-1.jpg",
   "/attached_assets/Villa/reflections-image-10.webp",
   "/attached_assets/Villa/reflections-image-11.webp"
 ];
