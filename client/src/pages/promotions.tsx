@@ -63,7 +63,7 @@ export default function Promotions() {
       </Section>
 
       {/* Special Occasions */}
-      <Section className="pt-0 pb-24">
+      <Section className="pt-[80px] pb-[80px]">
         <Container>
           <div className="mb-12 border-b border-black/10 pb-6">
              <h2 className="text-lg uppercase tracking-widest text-deep-teal font-medium">Special Occasions & Packages</h2>
@@ -77,6 +77,21 @@ export default function Promotions() {
                  </div>
               </Link>
             ))}
+          </div>
+
+          {/* Sister Property Promotion */}
+          <div className="mt-16 text-center py-12 px-8 bg-warm-sand/30 border border-warm-sand">
+            <h3 className="text-2xl font-serif text-deep-teal mb-4">Want to see more packages?</h3>
+            <p className="text-muted-foreground mb-6">Visit Rumours Luxury Villas for additional exclusive offers and experiences.</p>
+            <a 
+              href="https://rumours-rarotonga.com" 
+              target="_blank" 
+              rel="noopener noreferrer"
+            >
+              <StaggerButton variant="outline" className="border-deep-teal text-deep-teal hover:bg-deep-teal hover:text-white">
+                Visit Rumours Luxury Villas
+              </StaggerButton>
+            </a>
           </div>
         </Container>
       </Section>
