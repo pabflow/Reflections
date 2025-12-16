@@ -7,7 +7,7 @@ export default function Reviews() {
       <PageHeader 
         title="Guest Reviews" 
         subtitle="What People Say"
-        backgroundImage="/attached_assets/reflections-image-11.webp"
+        backgroundImage="/attached_assets/Villa/reflections-image-11.webp"
       />
       
       <Testimonials />
