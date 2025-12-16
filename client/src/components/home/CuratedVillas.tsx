@@ -29,11 +29,12 @@ export function CuratedVillas() {
           </div>
         </div>
 
-        {/* Single Villa - Full Width */}
-        <div className="villas_grid">
+        {/* Two Cards Side by Side */}
+        <div className="villas_grid grid grid-cols-1 md:grid-cols-2 gap-6">
           {villasData.slice(0, 1).map((villa) => (
             <VillaCard key={villa.id} villa={villa} />
           ))}
+          <SisterVillasCard />
         </div>
         
               </Container>
@@ -89,5 +90,47 @@ function VillaCard({ villa }: { villa: any }) {
       {/* Premium Border Effect on Hover */}
       <div className="absolute inset-0 border border-hero-foreground/0 group-hover:border-hero-foreground/10 transition-colors duration-500 pointer-events-none" />
     </Link>
+  );
+}
+
+function SisterVillasCard() {
+  return (
+    <a 
+      href="https://www.rumours-rarotonga.com" 
+      target="_blank" 
+      rel="noopener noreferrer"
+      className="group cursor-pointer block w-full min-h-[600px] relative overflow-hidden isolate bg-[#3D4A3A]"
+    >
+      {/* Background Pattern/Texture */}
+      <div className="absolute inset-0 opacity-10">
+        <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent" />
+      </div>
+
+      {/* Content - Centered */}
+      <div className="relative z-10 h-full flex flex-col items-center justify-center p-6 md:p-8 text-center">
+        <div className="max-w-md">
+          {/* Decorative Line */}
+          <div className="w-16 h-[1px] bg-hero-foreground/30 mx-auto mb-8" />
+          
+          <h3 className="heading-style-h3 text-hero-foreground mb-6 text-2xl md:text-3xl tracking-wide font-medium">
+            Explore Our Sister Villas at Rumours
+          </h3>
+          
+          <p className="text-sm text-hero-foreground/60 mb-8 font-light">
+            Discover our collection of luxury beachfront villas at Rumours Luxury Villas & Spa
+          </p>
+
+          <StaggerButton 
+            text="See More" 
+            href="https://www.rumours-rarotonga.com" 
+            variant="light" 
+            target="_blank"
+          />
+        </div>
+      </div>
+      
+      {/* Border Effect on Hover */}
+      <div className="absolute inset-0 border border-hero-foreground/0 group-hover:border-hero-foreground/10 transition-colors duration-500 pointer-events-none" />
+    </a>
   );
 }
