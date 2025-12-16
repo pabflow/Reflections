@@ -85,8 +85,8 @@ export function Hero() {
         
         <div ref={buttonRef}>
           <StaggerButton 
-            text="Explore Our Villas" 
-            href="/rumours-villas" 
+            text="Explore our Spa" 
+            href="/spa" 
             className="w-auto px-10 py-5"
           />
         </div>
