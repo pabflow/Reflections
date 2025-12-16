@@ -50,7 +50,7 @@ export function About() {
               </h2>
               {/* Removed max-w-md to let text expand fully */}
               <p ref={paraRef} className="text-sm md:text-base text-muted-foreground font-light mb-10 leading-relaxed text-pretty">
-                Rumours Luxury Villas is a luxury retreat in Muri Lagoon, designed for those seeking absolute privacy, romance, and a world-class experience. In an adults-only setting, our villas offer private pools, tropical gardens, and direct beach access.
+                Reflections on Rarotonga is a sister property to Rumours Luxury Villas in Muri Lagoon, offering a more intimate and wellness-focused experience, while maintaining the same standard of luxury and privacy.
               </p>
               
               <div className="about_button-wrapper mb-8">
