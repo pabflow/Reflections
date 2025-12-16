@@ -7,10 +7,6 @@ import { useWordsRotateIn, useLinesFadeIn, useMaskRollOut } from "@/hooks/use-gs
 
 export default function Dining() {
   const heroTitleRef = useWordsRotateIn();
-  const breakfastHeadingRef = useWordsRotateIn();
-  const breakfastTextRef = useLinesFadeIn();
-  const breakfastImageRef = useMaskRollOut();
-  const localHeadingRef = useWordsRotateIn();
   const localTextRef = useLinesFadeIn();
   const localImageRef = useMaskRollOut();
   const platterHeadingRef = useWordsRotateIn();
@@ -53,35 +49,12 @@ export default function Dining() {
       <Section className="bg-background">
         <Container size="large">
           <div className="space-y-24 md:space-y-32">
-            
-            {/* Breakfast Section */}
-            <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
-              <div className="order-2 md:order-1">
-                <div ref={breakfastImageRef} className="aspect-[4/3] overflow-hidden rounded-sm relative">
-                   <img 
-                    src="/attached_assets/dining-breakfast.jpg" 
-                    alt="Daily Continental Breakfast" 
-                    className="w-full h-full object-cover scale-110"
-                  />
-                </div>
-              </div>
-              
-              <div className="order-1 md:order-2 space-y-6">
-                <h2 ref={breakfastHeadingRef} className="heading-style-h2 text-deep-teal">Daily Continental Breakfast</h2>
-                <div className="w-16 h-[1px] bg-sand mb-6" />
-                <p ref={breakfastTextRef} className="text-style-body text-muted-foreground font-light text-lg">
-                  Rumours Luxury Villas provide daily continental breakfast for guests. Our breakfast platter is delivered to your villa each morning or the day before if you have an early tour planned. Please advise in advance if you have any special dietary requirements.
-                </p>
-              </div>
-            </div>
 
             {/* Restaurants Section */}
             <div className="grid md:grid-cols-2 gap-12 md:gap-20 items-center">
               <div className="space-y-6">
-                <h2 ref={localHeadingRef} className="heading-style-h2 text-deep-teal">Local Dining</h2>
-                <div className="w-16 h-[1px] bg-sand mb-6" />
                 <p ref={localTextRef} className="text-style-body text-muted-foreground font-light text-lg">
-                  Rumours does not have an on-site restaurant, but there are many wonderful restaurants close by and around the island that we would be happy to recommend and book for you. Please email us if you require any assistance prior to your stay.
+                  Reflections does not have an on-site restaurant, but there are many wonderful restaurants close by and around the island that we would be happy to recommend and book for you. Please <a href="mailto:info@reflectionsonrarotonga.com" className="text-primary hover:underline">email us</a> if you require any assistance prior to your stay.
                 </p>
               </div>
 
