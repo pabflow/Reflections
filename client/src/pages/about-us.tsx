@@ -31,9 +31,18 @@ export default function AboutUs() {
       <Section className="pt-20 pb-12">
         <Container size="medium" className="text-center">
           <div className="space-y-6">
-            <h2 ref={welcomeHeadingRef} className="text-3xl md:text-4xl font-serif text-deep-teal">Welcome to Rumours</h2>
+            <h2 ref={welcomeHeadingRef} className="text-3xl md:text-4xl font-serif text-deep-teal">Welcome to Reflections</h2>
             <p ref={welcomeTextRef} className="text-style-body text-muted-foreground leading-relaxed">
-              Rumours Luxury Villas has been specifically designed to create an atmosphere that one would expect when coming into a World Class standard of luxury beach resort accommodation on Muri Lagoon in Rarotonga, Cook Islands. In our adult-only Rumours location, one can enter their villa courtyard, close the door, enter their own private world, and enjoy an environment which is conducive to peace, relaxation, and romance. You can retreat completely from the worries of the world you have come to have a break from in this idyllic South Pacific location. Our staff are warm, friendly and will do all they can to ensure your holiday is all that you want it to be – though not intrusive, fully realizing that our guests are here to relax and enjoy time to themselves to rejuvenate and maybe enjoy some of the Waterfall Spa services to help them do this.
+              Reflections has been specifically designed to create an atmosphere that one would expect when coming into a World Class standard of luxury beach resort accommodation on Muri Lagoon in Rarotonga, Cook Islands. One can enter their villa courtyard, close the door, enter their own private world, and enjoy an environment which is conducive to peace, relaxation, romance. You can retreat completely from the worries of the world you have come to have a break from in this idyllic South Pacific location.
+            </p>
+            <p ref={welcomeTextRef} className="text-style-body text-muted-foreground leading-relaxed">
+              Boasting more privacy than any other luxury accomodation on the island, a second story bedroom with a view, and our award-winning Waterfall spa conviently on-site, you can be assured a holiday of relaxation and opulence.
+            </p>
+            <p ref={welcomeTextRef} className="text-style-body text-muted-foreground leading-relaxed">
+              Our staff are warm, friendly and will do all they can to ensure your holiday is all that you want it to be – though not intrusive, fully realizing that our guests are here to relax and enjoy time to themselves to rejuvenate and maybe enjoy some of the on-site Waterfall Spa services to help them do this.
+            </p>
+            <p ref={welcomeTextRef} className="text-style-body text-muted-foreground leading-relaxed">
+              Learn more about our villas and facilities by checking though our website, and see why we are often voted the best of the Cook Islands luxury resorts.
             </p>
           </div>
         </Container>
