@@ -1,15 +1,14 @@
 :root {
   /* 
    * 2. DISEÑO: PALETA DE COLORES 
-   * Nature-inspired green and blue palette
+   * Elegant spa-inspired palette
    */
-  --color-deep-teal: #4A5D4A;
-  --color-rich-teal: #6B9B6B;
-  --color-soft-mist: #A8D1B8;
-  --color-warm-earth: #C6894A;
-  --color-sand-gold: #2271B3;
-  --color-cream: #F5E6C8;
-  --color-light-blue: #D4E5F0;
+  --color-deep-teal: #3D4A3A;
+  --color-rich-teal: #785C7A;
+  --color-soft-mist: #E8E4DE;
+  --color-warm-earth: #9A8A7A;
+  --color-sand-gold: #C4B5A0;
+  --color-cream: #F5F3EE;
   --color-white: #ffffff;
   --color-black: #0f0f0f;
 
@@ -82,27 +81,27 @@
 
 /* Dark Mode Overrides */
 .dark {
-  --color-bg: #3a4a3a;
-  --color-surface: #4A5D4A;
-  --color-surface-alt: #3f4f3f;
-  --color-surface-elevated: #5a6d5a;
+  --color-bg: #2D352B;
+  --color-surface: #3D4A3A;
+  --color-surface-alt: #333D31;
+  --color-surface-elevated: #4A5747;
   
   --color-text-main: var(--color-cream);
   --color-text-muted: var(--color-soft-mist);
   --color-text-inverse: var(--color-deep-teal);
   
-  --color-primary: var(--color-warm-earth);
-  --color-primary-soft: rgba(198, 137, 74, 0.2);
-  --color-border: rgba(198, 137, 74, 0.3);
+  --color-primary: var(--color-rich-teal);
+  --color-primary-soft: rgba(120, 92, 122, 0.3);
+  --color-border: rgba(196, 181, 160, 0.3);
   
   /* Card colors for dark */
-  --color-card-bg: #4A5D4A;
-  --color-card-border: rgba(198, 137, 74, 0.1);
+  --color-card-bg: #3D4A3A;
+  --color-card-border: rgba(196, 181, 160, 0.1);
   
   /* Hero sections remain dark in both modes */
-  --color-hero-bg: #3a4a3a;
+  --color-hero-bg: #2D352B;
   --color-hero-text: var(--color-cream);
-  --color-accent-section: #3a4a3a;
+  --color-accent-section: #2D352B;
   
   --shadow-soft: 0 12px 40px rgba(0,0,0,0.5);
   --shadow-card: 0 4px 20px rgba(0,0,0,0.3);
