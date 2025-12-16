@@ -6,9 +6,10 @@ interface SEOProps {
   slug?: string;
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
-export function SEO({ slug, title, description }: SEOProps) {
+export function SEO({ slug, title, description, noindex = false }: SEOProps) {
   const [location] = useLocation();
   const currentPath = slug || location;
   
@@ -29,6 +30,14 @@ export function SEO({ slug, title, description }: SEOProps) {
       }
       tag.setAttribute('content', content);
     };
+    
+    // Handle robots meta tag for noindex pages
+    if (noindex) {
+      updateMetaName('robots', 'noindex, nofollow');
+    } else {
+      // Restore default robots directive for indexable pages
+      updateMetaName('robots', 'index, follow');
+    }
 
     const updateMetaProperty = (property: string, content: string) => {
       let tag = document.querySelector(`meta[property="${property}"]`);
@@ -92,7 +101,7 @@ export function SEO({ slug, title, description }: SEOProps) {
       script.textContent = JSON.stringify(schemaWithUrl);
     }
 
-  }, [finalTitle, finalDesc, config, currentPath]);
+  }, [finalTitle, finalDesc, config, currentPath, noindex]);
 
   return null;
 }

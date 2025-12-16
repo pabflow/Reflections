@@ -1,11 +1,9 @@
 import { Container } from "@/components/layout/system/Container";
 import { Section } from "@/components/layout/system/Section";
-import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { ArrowRight, MoveRight } from "lucide-react";
+import { MoveRight } from "lucide-react";
 import villasData from "@/cms/villas.json";
 import { useWordsRotateIn, useMaskRollOut } from "@/hooks/use-gsap-animations";
-import { StaggerButton } from "@/components/ui/stagger-button";
 
 export function CuratedVillas() {
   const headingRef = useWordsRotateIn();
@@ -36,8 +34,7 @@ export function CuratedVillas() {
           ))}
           <SisterVillasCard />
         </div>
-        
-              </Container>
+      </Container>
     </Section>
   );
 }
@@ -117,12 +114,22 @@ function SisterVillasCard() {
           
           <p className="text-sm text-hero-foreground/60 mb-8 font-light">Discover our collection of luxury villas at Rumours Luxury Villas</p>
 
-          <StaggerButton 
-            text="See More" 
-            href="https://www.rumours-rarotonga.com" 
-            variant="light" 
-            target="_blank"
-          />
+          <span className="btn-animate-chars inline-block">
+            <span className="btn-animate-chars__bg bg-white"></span>
+            <span className="btn-animate-chars__text text-deep-teal" data-button-animate-chars="">
+              {"See More".split('').map((char, index) => (
+                <span 
+                  key={index} 
+                  style={{ 
+                    transitionDelay: `${index * 0.02}s`,
+                    whiteSpace: char === ' ' ? 'pre' : 'normal'
+                  }}
+                >
+                  {char}
+                </span>
+              ))}
+            </span>
+          </span>
         </div>
       </div>
     </a>
