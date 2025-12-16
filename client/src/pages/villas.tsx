@@ -33,7 +33,7 @@ function VillaItem({ villa, index }: { villa: any, index: number }) {
           <span className="text-primary uppercase tracking-[0.2em] text-xs font-medium block">
             {villa.size} • {villa.guests} Guests
           </span>
-          <h2 ref={headingRef} className="heading-style-h2 text-deep-teal">
+          <h2 ref={headingRef} className="heading-style-h2 text-deep-teal text-[42px]">
             {villa.name}
           </h2>
           <div className="w-16 h-[1px] bg-deep-teal/20" />
