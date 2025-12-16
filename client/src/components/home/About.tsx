@@ -80,7 +80,7 @@ export function About() {
               </div>
               <div className="stats_item space-y-2 flex flex-col items-center md:items-start">
                 <p className="heading-style-h3 text-foreground text-center md:text-left w-full">
-                  <Counter value={5} />
+                  <Counter value={2} />
                 </p>
                 <p className="text-[10px] uppercase tracking-widest text-foreground/70 font-medium text-center md:text-left">Luxurious villas</p>
               </div>
