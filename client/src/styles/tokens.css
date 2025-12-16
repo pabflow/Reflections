@@ -1,14 +1,14 @@
 :root {
   /* 
    * 2. DISEÑO: PALETA DE COLORES 
-   * Based on "Dark Ocean" palette from previous steps
+   * Based on earthy sage green palette
    */
-  --color-deep-teal: #7c8a78;
-  --color-rich-teal: #7c8a78;
-  --color-soft-mist: #A6B5B4;
-  --color-warm-earth: #8C7361;
-  --color-sand-gold: #D2AF94;
-  --color-cream: #F9F7F2;
+  --color-deep-teal: #5C6B45;
+  --color-rich-teal: #9CB26C;
+  --color-soft-mist: #D4C4A8;
+  --color-warm-earth: #9A7B54;
+  --color-sand-gold: #C4A882;
+  --color-cream: #E0D5CF;
   --color-white: #ffffff;
   --color-black: #0f0f0f;
 
@@ -81,27 +81,27 @@
 
 /* Dark Mode Overrides */
 .dark {
-  --color-bg: #001a20;
-  --color-surface: #002D37;
-  --color-surface-alt: #00222a;
-  --color-surface-elevated: #003845;
+  --color-bg: #3d4a35;
+  --color-surface: #5C6B45;
+  --color-surface-alt: #4a5a3d;
+  --color-surface-elevated: #6a7a55;
   
   --color-text-main: var(--color-cream);
   --color-text-muted: var(--color-soft-mist);
   --color-text-inverse: var(--color-deep-teal);
   
   --color-primary: var(--color-sand-gold);
-  --color-primary-soft: rgba(210, 175, 148, 0.2);
-  --color-border: rgba(210, 175, 148, 0.3);
+  --color-primary-soft: rgba(196, 168, 130, 0.2);
+  --color-border: rgba(196, 168, 130, 0.3);
   
   /* Card colors for dark */
-  --color-card-bg: #002D37;
-  --color-card-border: rgba(210, 175, 148, 0.1);
+  --color-card-bg: #5C6B45;
+  --color-card-border: rgba(196, 168, 130, 0.1);
   
   /* Hero sections remain dark in both modes */
-  --color-hero-bg: #001a20;
+  --color-hero-bg: #3d4a35;
   --color-hero-text: var(--color-cream);
-  --color-accent-section: #001a20;
+  --color-accent-section: #3d4a35;
   
   --shadow-soft: 0 12px 40px rgba(0,0,0,0.5);
   --shadow-card: 0 4px 20px rgba(0,0,0,0.3);
