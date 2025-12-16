@@ -231,12 +231,12 @@
   },
   {
     "from": "/Book",
-    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=881IH4FWjMFAE8LFaziTCcqy51klgX1osiSqQycAr9F3gIDajUwNzAxMSI=",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
     "note": "Direct booking link - external redirect"
   },
   {
     "from": "/book",
-    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=881IH4FWjMFAE8LFaziTCcqy51klgX1osiSqQycAr9F3gIDajUwNzAxMSI=",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
     "note": "Direct booking link - external redirect"
   },
   {
