@@ -29,9 +29,9 @@ export function CuratedVillas() {
           </div>
         </div>
 
-        {/* Grid of 4 - Modified to 2x2 Grid as requested */}
-        <div className="villas_grid grid grid-cols-1 md:grid-cols-2 gap-6">
-          {villasData.slice(0, 4).map((villa) => (
+        {/* Single Villa - Full Width */}
+        <div className="villas_grid">
+          {villasData.slice(0, 1).map((villa) => (
             <VillaCard key={villa.id} villa={villa} />
           ))}
         </div>
@@ -45,17 +45,17 @@ function VillaCard({ villa }: { villa: any }) {
   const imageRef = useMaskRollOut();
   
   return (
-    <Link href={`/villas/${villa.slug}`} className="villa_card group cursor-pointer block h-full min-h-[500px] relative overflow-hidden isolate">
+    <Link href={`/villas/${villa.slug}`} className="villa_card group cursor-pointer block w-full min-h-[600px] relative overflow-hidden isolate">
       {/* Image Container - Full height background */}
       <div ref={imageRef} className="absolute inset-0 w-full h-full z-0">
         <img 
-          src={villa.thumbnail} 
+          src="/attached_assets/Villa/reflections-image-15.webp" 
           alt={villa.name} 
           className="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-110"
           loading="lazy"
           decoding="async"
-          width={800}
-          height={600}
+          width={1920}
+          height={800}
         />
         {/* Gradient Overlay - Stronger Opacity */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-black/20 opacity-90 group-hover:opacity-100 transition-opacity duration-500" />
