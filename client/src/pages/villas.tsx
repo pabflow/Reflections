@@ -6,7 +6,7 @@ import { Testimonials } from "@/components/home/Testimonials";
 import villasData from "@/cms/villas.json";
 import { useMaskRollOut, useWordsRotateIn, useLinesFadeIn } from "@/hooks/use-gsap-animations";
 
-import reflections_image_15 from "@assets/reflections-image-15.webp";
+import reflections_image_15 from "@assets/Villa/reflections-image-15.webp";
 
 interface VillasPageProps {
   category?: string;
