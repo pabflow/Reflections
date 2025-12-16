@@ -192,7 +192,7 @@ export default function Spa() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div ref={giftImageRef} className="aspect-[4/3] overflow-hidden relative rounded-sm">
               <img 
-                src="/attached_assets/spa/spa-waiting-room.jpg" 
+                src="/attached_assets/spa/spa-waiting-room.webp" 
                 alt="Waterfall Spa Interior" 
                 className="w-full h-full object-cover scale-110"
               />
@@ -252,7 +252,7 @@ export default function Spa() {
                 ref={videoRef}
                 className="absolute inset-0 w-full h-full object-cover"
                 src="/images/spa-waterfall-video.mp4"
-                poster="/attached_assets/spa/spa-woman-waterfall.jpg"
+                poster="/attached_assets/spa/spa-woman-waterfall.webp"
                 muted
                 loop
                 playsInline
@@ -413,7 +413,7 @@ export default function Spa() {
               
               <div ref={hydroImageRef} className="aspect-[4/3] overflow-hidden rounded-2xl">
                 <img 
-                  src="/attached_assets/spa/spa-woman-shower.jpg" 
+                  src="/attached_assets/spa/spa-woman-shower.webp" 
                   alt="Vichy Shower Treatment" 
                   className="w-full h-full object-cover scale-110"
                 />
@@ -529,7 +529,7 @@ export default function Spa() {
                   </p>
                   <div className="mt-8 aspect-[4/3] rounded-sm overflow-hidden hidden md:block">
                     <img 
-                      src="/attached_assets/spa/spa-woman-laying-down.jpg" 
+                      src="/attached_assets/spa/spa-woman-laying-down.webp" 
                       alt="Relaxing Massage" 
                       className="w-full h-full object-cover"
                     />

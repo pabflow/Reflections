@@ -60,7 +60,7 @@ export default function Dining() {
 
               <div ref={localImageRef} className="aspect-[4/3] overflow-hidden rounded-sm relative">
                  <img 
-                  src="/attached_assets/dining-hero.jpg" 
+                  src="/attached_assets/dining-hero.webp" 
                   alt="Local Dining" 
                   className="w-full h-full object-cover scale-110"
                 />
@@ -72,7 +72,7 @@ export default function Dining() {
               <div className="order-2 md:order-1">
                 <div ref={platterImageRef} className="aspect-[4/3] overflow-hidden rounded-sm relative">
                    <img 
-                    src="/attached_assets/dining-platter.jpg" 
+                    src="/attached_assets/dining-platter.webp" 
                     alt="Island Platter" 
                     className="w-full h-full object-cover scale-110"
                   />

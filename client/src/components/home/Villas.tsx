@@ -7,21 +7,21 @@ const villas = [
     id: 1,
     title: "Beachfront Romance Villa",
     description: "Perfect for honeymooners, featuring a private courtyard pool and direct beach access.",
-    image: "/attached_assets/image_1764238329234.png",
+    image: "/attached_assets/image_1764238329234.webp",
     features: ["Private Pool", "Beachfront", "150m²"]
   },
   {
     id: 2,
     title: "Platinum Beachfront Villa",
     description: "Our most exclusive accommodation with panoramic lagoon views and ultimate privacy.",
-    image: "/attached_assets/image_1764238304946.png",
+    image: "/attached_assets/image_1764238304946.webp",
     features: ["Private Pool", "Spa Bath", "200m²"]
   },
   {
     id: 3,
     title: "Ultimate Pool Villa",
     description: "Spacious two-bedroom sanctuary designed for families or friends traveling together.",
-    image: "/attached_assets/image_1764238508162.png",
+    image: "/attached_assets/image_1764238508162.webp",
     features: ["2 Bedrooms", "Large Pool", "Garden View"]
   }
 ];

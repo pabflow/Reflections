@@ -8,13 +8,13 @@ const amenitiesImages = [
   {
     title: "Spa & Wellness",
     desc: "Relax, rejuvenate, and restore with world-class spa treatments.",
-    img: "/attached_assets/spa_wellness_1764326227613.jpg",
+    img: "/attached_assets/spa_wellness_1764326227613.webp",
     link: "/spa"
   },
   {
     title: "Dining",
     desc: "Savor exquisite flavors with in-villa dining and curated local culinary experiences.",
-    img: "/attached_assets/dining/dining.jpg",
+    img: "/attached_assets/dining/dining.webp",
     link: "/dining" 
   }
 ];

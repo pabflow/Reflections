@@ -15,7 +15,7 @@ export function PageHeader({ title, subtitle, backgroundImage, className }: Page
     <div className={cn("relative h-[60vh] w-full overflow-hidden flex items-center justify-center text-center", className)}>
       {/* Background with Parallax-like fixed position if desired, or just cover */}
       <img 
-        src={backgroundImage || '/attached_assets/image_1764238357417.png'}
+        src={backgroundImage || '/attached_assets/image_1764238357417.webp'}
         alt=""
         className="absolute inset-0 w-full h-full object-cover block"
         loading="eager"

@@ -17,7 +17,7 @@ export function Experience() {
             <div className="absolute -top-10 -left-10 w-32 h-32 bg-secondary/20 -z-10 rounded-full blur-3xl" />
             <div className="relative aspect-[4/3] overflow-hidden">
               <img 
-                src="/attached_assets/image_1764238448411.png" 
+                src="/attached_assets/image_1764238448411.webp" 
                 alt="Spa Experience" 
                 className="w-full h-full object-cover"
               />

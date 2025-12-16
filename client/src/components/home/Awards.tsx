@@ -3,31 +3,31 @@ import { Section } from "@/components/layout/system/Section";
 
 const awards = [
   {
-    img: "/attached_assets/awards/1_1765593385994.png",
+    img: "/attached_assets/awards/1_1765593385994.webp",
     alt: "TripAdvisor Travelers' Choice 2022"
   },
   {
-    img: "/attached_assets/awards/2_1765593385994.png",
+    img: "/attached_assets/awards/2_1765593385994.webp",
     alt: "International Travel Awards Winner 2022"
   },
   {
-    img: "/attached_assets/awards/3_1765593385994.png",
+    img: "/attached_assets/awards/3_1765593385994.webp",
     alt: "International Travel Awards 2022 Winner"
   },
   {
-    img: "/attached_assets/awards/4_1765593385993.png",
+    img: "/attached_assets/awards/4_1765593385993.webp",
     alt: "World Luxury Spa Awards Winner 2019"
   },
   {
-    img: "/attached_assets/awards/5_1765593385993.png",
+    img: "/attached_assets/awards/5_1765593385993.webp",
     alt: "World Luxury Spa Awards Certificate 2019"
   },
   {
-    img: "/attached_assets/awards/6_1765593385993.png",
+    img: "/attached_assets/awards/6_1765593385993.webp",
     alt: "Boutique Hotel Awards Winner 2018"
   },
   {
-    img: "/attached_assets/awards/7_1765593385993.png",
+    img: "/attached_assets/awards/7_1765593385993.webp",
     alt: "Seven Stars Luxury Hospitality 2016"
   }
 ];

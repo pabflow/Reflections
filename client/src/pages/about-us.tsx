@@ -23,7 +23,7 @@ export default function AboutUs() {
       <PageHeader 
         title="About Us" 
         subtitle="World Class Luxury in the Cook Islands"
-        backgroundImage="/attached_assets/about/hero-boat.jpg"
+        backgroundImage="/attached_assets/about/hero-boat.webp"
         className="items-center justify-center text-center"
       />
       
@@ -78,7 +78,7 @@ export default function AboutUs() {
       {/* About Rarotonga - Redesigned */}
       <Section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0">
-           <img src="/attached_assets/about/beach-palm-boat.jpg" alt="Rarotonga" className="w-full h-full object-cover" />
+           <img src="/attached_assets/about/beach-palm-boat.webp" alt="Rarotonga" className="w-full h-full object-cover" />
            <div className="absolute inset-0 bg-black/30" />
         </div>
         <Container className="relative z-10">
@@ -136,7 +136,7 @@ export default function AboutUs() {
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
              <div ref={danceImageRef} className="aspect-[4/5] overflow-hidden rounded-sm lg:order-2">
-              <img src="/attached_assets/about/dance.jpg" alt="Cultural Dance" className="w-full h-full object-cover scale-110" />
+              <img src="/attached_assets/about/dance.webp" alt="Cultural Dance" className="w-full h-full object-cover scale-110" />
             </div>
             <div className="space-y-6 lg:order-1">
               <h2 ref={danceHeadingRef} className="text-3xl md:text-4xl font-serif text-deep-teal">Song and Dance</h2>
@@ -163,7 +163,7 @@ export default function AboutUs() {
             <div className="space-y-6">
               <h3 className="text-2xl font-serif text-deep-teal">What To Do</h3>
               <div className="aspect-video overflow-hidden rounded-sm mb-6">
-                <img src="/attached_assets/about/lagoon.jpg" alt="Lagoon Activities" className="w-full h-full object-cover" />
+                <img src="/attached_assets/about/lagoon.webp" alt="Lagoon Activities" className="w-full h-full object-cover" />
               </div>
               <div className="space-y-4">
                 <p className="text-style-body text-muted-foreground">
@@ -179,7 +179,7 @@ export default function AboutUs() {
             <div className="space-y-6">
               <h3 className="text-2xl font-serif text-deep-teal">Cook Islands Currency</h3>
                <div className="aspect-video overflow-hidden rounded-sm mb-6">
-                <img src="/attached_assets/about/kia-orana.jpg" alt="Currency and Hospitality" className="w-full h-full object-cover" />
+                <img src="/attached_assets/about/kia-orana.webp" alt="Currency and Hospitality" className="w-full h-full object-cover" />
               </div>
               <div className="space-y-4">
                 <p className="text-style-body text-muted-foreground">

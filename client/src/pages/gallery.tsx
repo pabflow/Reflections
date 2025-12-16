@@ -62,28 +62,28 @@ const villaImages = [
 ];
 
 const spaImages = [
-  "/attached_assets/spa/couples-massage-spa.jpg",
-  "/attached_assets/spa/spa-treatment-woman-shower.jpg",
-  "/attached_assets/spa/spa-waiting-room.jpg",
-  "/attached_assets/spa/spa-woman-laying-down.jpg",
-  "/attached_assets/spa/spa-woman-shower.jpg",
-  "/attached_assets/spa/spa-woman-waterfall.jpg",
-  "/attached_assets/spa/spa-woman-with-rocks.jpg"
+  "/attached_assets/spa/couples-massage-spa.webp",
+  "/attached_assets/spa/spa-treatment-woman-shower.webp",
+  "/attached_assets/spa/spa-waiting-room.webp",
+  "/attached_assets/spa/spa-woman-laying-down.webp",
+  "/attached_assets/spa/spa-woman-shower.webp",
+  "/attached_assets/spa/spa-woman-waterfall.webp",
+  "/attached_assets/spa/spa-woman-with-rocks.webp"
 ];
 
 const diningImages = [
-  "/attached_assets/dining/dining.jpg",
-  "/attached_assets/Dining_1764326227612.jpg",
-  "/attached_assets/dining-breakfast.jpg",
-  "/attached_assets/dining-hero.jpg",
-  "/attached_assets/dining-platter.jpg",
-  "/attached_assets/stock_images/fine_dining_tropical_bfbba197.jpg"
+  "/attached_assets/dining/dining.webp",
+  "/attached_assets/Dining_1764326227612.webp",
+  "/attached_assets/dining-breakfast.webp",
+  "/attached_assets/dining-hero.webp",
+  "/attached_assets/dining-platter.webp",
+  "/attached_assets/stock_images/fine_dining_tropical_bfbba197.webp"
 ];
 
 const rarotongaImages = [
-  "/attached_assets/stock_images/rarotonga_beach_lago_4eff0d6c.jpg",
-  "/attached_assets/stock_images/rarotonga_beach_lago_54841aef.jpg",
-  "/attached_assets/Aerial-View-Island-Ocean_1764309249134.jpg"
+  "/attached_assets/stock_images/rarotonga_beach_lago_4eff0d6c.webp",
+  "/attached_assets/stock_images/rarotonga_beach_lago_54841aef.webp",
+  "/attached_assets/Aerial-View-Island-Ocean_1764309249134.webp"
 ];
 
 const galleryData: Record<string, string[]> = {
@@ -118,7 +118,7 @@ export default function Gallery() {
       <PageHeader 
         title="Gallery" 
         subtitle="Visual Journey"
-        backgroundImage="/attached_assets/Aerial-View-Island-Ocean_1764309249134.jpg"
+        backgroundImage="/attached_assets/Aerial-View-Island-Ocean_1764309249134.webp"
       />
       
       <Section spacing="large">

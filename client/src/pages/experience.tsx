@@ -10,7 +10,7 @@ export default function Experience() {
       <PageHeader 
         title="Experiences" 
         subtitle="Discover Rarotonga"
-        backgroundImage="/attached_assets/stock_images/rarotonga_beach_lago_4eff0d6c.jpg"
+        backgroundImage="/attached_assets/stock_images/rarotonga_beach_lago_4eff0d6c.webp"
       />
       
       <Section spacing="large">
@@ -26,17 +26,17 @@ export default function Experience() {
                {
                  title: "Lagoon Cruises",
                  desc: "Explore the crystal clear waters of Muri Lagoon on a private glass-bottom boat charter.",
-                 img: "/attached_assets/stock_images/rarotonga_beach_lago_54841aef.jpg"
+                 img: "/attached_assets/stock_images/rarotonga_beach_lago_54841aef.webp"
                },
                {
                  title: "Mountain Treks",
                  desc: "Guided hikes through the lush interior of the island, discovering waterfalls and ancient sites.",
-                 img: "/attached_assets/image_1764238478072.png"
+                 img: "/attached_assets/image_1764238478072.webp"
                },
                {
                  title: "Cultural Nights",
                  desc: "Experience the vibrant culture of the Cook Islands with traditional drumming, dance, and feasting.",
-                 img: "/attached_assets/stock_images/fine_dining_tropical_bfbba197.jpg"
+                 img: "/attached_assets/stock_images/fine_dining_tropical_bfbba197.webp"
                }
              ].map((item, i) => (
                <div key={i} className="group relative overflow-hidden aspect-[3/4]">
