@@ -1,33 +1,34 @@
 [
   {
     "slug": "/",
-    "title": "Rumours Luxury Villas & Spa | Rarotonga Cook Islands",
-    "metaTitle": "Rumours Luxury Villas - 5-Star Beachfront Villas Rarotonga",
-    "metaDescription": "Experience world-class luxury at Rumours Luxury Villas & Spa in Rarotonga. Private beachfront villas with pools on Muri Lagoon. Top 1% TripAdvisor.",
-    "metaTags": ["luxury villas rarotonga", "cook islands accommodation", "beachfront villa", "private pool villa", "muri lagoon"],
+    "title": "Luxury Accommodation - Reflections On Rarotonga",
+    "metaTitle": "Luxury Accommodation - Reflections On Rarotonga",
+    "metaDescription": "Luxury 5 star Beachfront Villas in Cook Islands Rarotonga. Reflections is a luxury accommodation with a long running history of 5 star experiences.",
+    "metaTags": ["luxury villas rarotonga", "cook islands accommodation", "beachfront villa", "private pool villa", "reflections rarotonga"],
     "openGraph": {
-      "ogTitle": "Rumours Luxury Villas & Spa | Rarotonga",
-      "ogDescription": "5-star beachfront villas with private pools on Muri Lagoon. Award-winning spa. Top 1% TripAdvisor.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "Luxury Accommodation - Reflections On Rarotonga",
+      "ogDescription": "Luxury 5 star Beachfront Villas in Cook Islands Rarotonga. Private pools, Waterfall Spa & pristine beaches.",
+      "ogImage": "/attached_assets/og-cover.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "Hotel",
-      "name": "Rumours Luxury Villas & Spa",
-      "image": "/attached_assets/image_1764238357417.png",
-      "description": "World-class luxury beachfront villas with private pools on Muri Lagoon, Rarotonga.",
+      "name": "Reflections On Rarotonga",
+      "image": "/attached_assets/og-cover.png",
+      "description": "Luxury 5 star Beachfront Villas in Cook Islands Rarotonga with a long running history of 5 star experiences.",
       "starRating": {
         "@type": "Rating",
         "ratingValue": "5"
       },
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Main Road, Muri Beach",
+        "streetAddress": "Main Road, Tikioki",
         "addressLocality": "Rarotonga",
         "addressCountry": "Cook Islands"
       },
       "telephone": "+682-22551",
-      "priceRange": "NZ$1250 - NZ$2300"
+      "priceRange": "NZ$1500+"
     }
   },
   {
@@ -39,7 +40,8 @@
     "openGraph": {
       "ogTitle": "Rumours Luxury Villas Collection",
       "ogDescription": "Private pool villas on Muri Lagoon. Platinum, Beachfront & Beachside options.",
-      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg"
+      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -50,37 +52,40 @@
   },
   {
     "slug": "/reflections-villas",
-    "title": "Reflections Villas | Garden & Beachfront Villas Rarotonga",
-    "metaTitle": "Reflections Villas - Award-Winning Spa Villas Rarotonga",
-    "metaDescription": "Reflections Villas feature direct access to our award-winning Waterfall Spa. Garden & Beachfront options with private pools.",
-    "metaTags": ["reflections villas", "spa villa", "rarotonga accommodation", "waterfall spa"],
+    "title": "Reflections Beachfront Villa - Reflections On Rarotonga",
+    "metaTitle": "Reflections Beachfront Villa - Luxury Villa Rarotonga",
+    "metaDescription": "Reflections Beachfront Villa features direct access to our award-winning Waterfall Spa. Private pool, beachfront location & 5-star luxury.",
+    "metaTags": ["reflections villas", "spa villa", "rarotonga accommodation", "waterfall spa", "beachfront villa"],
     "openGraph": {
-      "ogTitle": "Reflections Villas at Rumours",
-      "ogDescription": "Spa-adjacent villas with private pools and award-winning treatments.",
-      "ogImage": "/attached_assets/image_1764238329234.png"
+      "ogTitle": "Reflections Beachfront Villa - Reflections On Rarotonga",
+      "ogDescription": "Beachfront villa with private pool and access to award-winning Waterfall Spa.",
+      "ogImage": "/attached_assets/image_1764238329234.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      "name": "Reflections Villas Collection"
+      "@type": "HotelRoom",
+      "name": "Reflections Beachfront Villa",
+      "description": "Luxury beachfront villa with private pool and spa access"
     }
   },
   {
     "slug": "/spa",
-    "title": "Waterfall Spa | Award-Winning Day Spa Rarotonga",
-    "metaTitle": "Waterfall Spa Rarotonga - World Luxury Spa Award Winner",
-    "metaDescription": "Multi award-winning Waterfall Spa in Rarotonga. Vichy showers, couples massages, organic treatments. Preferential rates for villa guests.",
-    "metaTags": ["waterfall spa", "rarotonga spa", "couples massage", "day spa cook islands"],
+    "title": "Spa - Reflections On Rarotonga",
+    "metaTitle": "Waterfall Spa - World Luxury Spa Award Winner Rarotonga",
+    "metaDescription": "Multi award-winning Waterfall Spa in Rarotonga. Best Resort Spa in Cook Islands 2011-2019. Vichy showers, couples massages & organic treatments.",
+    "metaTags": ["waterfall spa", "rarotonga spa", "couples massage", "day spa cook islands", "best spa rarotonga"],
     "openGraph": {
-      "ogTitle": "Waterfall Spa | Rumours Rarotonga",
-      "ogDescription": "World Luxury Spa Award winner. Tropical treatments in a stunning waterfall setting.",
-      "ogImage": "/attached_assets/image_1764238448411.png"
+      "ogTitle": "Spa - Reflections On Rarotonga",
+      "ogDescription": "World Luxury Spa Award winner. Best Resort Spa in Cook Islands. Vichy showers & tropical treatments.",
+      "ogImage": "/attached_assets/image_1764238448411.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "DaySpa",
       "name": "Waterfall Spa",
-      "description": "Award-winning day spa at Rumours Luxury Villas, Rarotonga",
+      "description": "Multi award-winning Waterfall Spa - Best Resort Spa in Cook Islands 2011-2019",
       "telephone": "+682-58645",
       "address": {
         "@type": "PostalAddress",
@@ -91,32 +96,34 @@
   },
   {
     "slug": "/dining",
-    "title": "Dining Options | Rumours Luxury Villas Rarotonga",
-    "metaTitle": "Dining at Rumours - Daily Breakfast & Island Platters",
-    "metaDescription": "Daily continental breakfast delivered to your villa. Island grazing platters available. Nearby restaurant recommendations and bookings arranged.",
-    "metaTags": ["rarotonga dining", "villa breakfast", "island platter", "cook islands food"],
+    "title": "Dining Options - Reflections On Rarotonga",
+    "metaTitle": "Dining Options - Reflections On Rarotonga",
+    "metaDescription": "Explore dining options at Reflections On Rarotonga. Island grazing platters, nearby restaurant recommendations & bookings arranged for guests.",
+    "metaTags": ["rarotonga dining", "villa breakfast", "island platter", "cook islands food", "grazing platter"],
     "openGraph": {
-      "ogTitle": "Dining at Rumours Villas",
-      "ogDescription": "Daily breakfast delivery, island platters & nearby restaurant recommendations.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "Dining Options - Reflections On Rarotonga",
+      "ogDescription": "Island grazing platters & nearby restaurant recommendations for villa guests.",
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "FoodService",
-      "name": "Rumours Villa Dining",
-      "description": "Continental breakfast and island platters for villa guests"
+      "name": "Reflections Villa Dining",
+      "description": "Island platters and restaurant recommendations for villa guests"
     }
   },
   {
     "slug": "/experience",
-    "title": "Rarotonga Experience | Things to Do Cook Islands",
-    "metaTitle": "Rarotonga Activities & Experiences - Cook Islands Guide",
-    "metaDescription": "Discover Rarotonga's crystal lagoons, tropical islands & local culture. Snorkeling, kayaking, island tours & more. Your Cook Islands adventure awaits.",
-    "metaTags": ["rarotonga activities", "cook islands things to do", "muri lagoon", "island tours"],
+    "title": "Rarotonga - Reflections On Rarotonga",
+    "metaTitle": "Rarotonga - Things to Do in Cook Islands",
+    "metaDescription": "Discover Rarotonga's crystal lagoons, tropical islands & local culture. Climate, currency, activities & everything you need to know before visiting.",
+    "metaTags": ["rarotonga activities", "cook islands things to do", "rarotonga climate", "cook islands currency"],
     "openGraph": {
-      "ogTitle": "Experience Rarotonga",
+      "ogTitle": "Rarotonga - Reflections On Rarotonga",
       "ogDescription": "Crystal lagoons, tropical adventures & authentic Cook Islands culture.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -127,102 +134,108 @@
   },
   {
     "slug": "/about-us",
-    "title": "About Us | Rumours Luxury Villas & Spa Rarotonga",
-    "metaTitle": "About Rumours - 5-Star Luxury Resort Cook Islands",
-    "metaDescription": "World-class luxury on Muri Lagoon since 2005. Adult-only beachfront villas with private pools. Voted top 1% of South Pacific luxury resorts.",
-    "metaTags": ["about rumours", "luxury resort rarotonga", "muri lagoon resort", "cook islands hotel"],
+    "title": "About Us - Reflections On Rarotonga",
+    "metaTitle": "About Us - Reflections On Rarotonga",
+    "metaDescription": "Luxury 5 star beachfront villas in Rarotonga with a long running history of exceptional service and unforgettable experiences.",
+    "metaTags": ["about reflections", "luxury resort rarotonga", "rarotonga villas", "cook islands hotel"],
     "openGraph": {
-      "ogTitle": "About Rumours Luxury Villas",
-      "ogDescription": "World-class luxury, warm service & unforgettable memories on Muri Lagoon.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "About Us - Reflections On Rarotonga",
+      "ogDescription": "Luxury 5 star beachfront villas with a long running history of 5 star experiences.",
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "AboutPage",
-      "name": "About Rumours Luxury Villas"
+      "name": "About Reflections On Rarotonga"
     }
   },
   {
     "slug": "/promotions",
-    "title": "Specials & Packages | Rumours Luxury Villas Rarotonga",
-    "metaTitle": "Rarotonga Deals - Honeymoon, Babymoon & Early Bird Packages",
+    "title": "Promotions - Reflections On Rarotonga",
+    "metaTitle": "Promotions - Reflections On Rarotonga",
     "metaDescription": "Exclusive deals on luxury villa stays. Honeymoon packages, early bird discounts & last minute specials. Book direct for bonus inclusions.",
     "metaTags": ["rarotonga deals", "honeymoon package", "villa specials", "cook islands offers"],
     "openGraph": {
-      "ogTitle": "Specials & Packages | Rumours",
+      "ogTitle": "Promotions - Reflections On Rarotonga",
       "ogDescription": "Exclusive villa packages including honeymoon, babymoon & early bird deals.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "OfferCatalog",
-      "name": "Rumours Special Packages"
+      "name": "Reflections Special Packages"
     }
   },
   {
     "slug": "/gallery",
-    "title": "Photo Gallery | Rumours Luxury Villas Rarotonga",
-    "metaTitle": "Gallery - Luxury Villas & Muri Lagoon Photos",
-    "metaDescription": "Browse photos of our luxury villas, Muri Lagoon views, Waterfall Spa & tropical surroundings. See why we're rated top 1% in the South Pacific.",
-    "metaTags": ["rarotonga photos", "villa gallery", "muri lagoon pictures", "cook islands resort"],
+    "title": "Gallery - Reflections On Rarotonga",
+    "metaTitle": "Gallery - Reflections On Rarotonga",
+    "metaDescription": "Browse photos of our luxury beachfront villas, Waterfall Spa & tropical surroundings in Rarotonga, Cook Islands.",
+    "metaTags": ["rarotonga photos", "villa gallery", "cook islands resort", "reflections gallery"],
     "openGraph": {
-      "ogTitle": "Rumours Photo Gallery",
-      "ogDescription": "Stunning images of our villas, spa & Muri Lagoon paradise.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "Gallery - Reflections On Rarotonga",
+      "ogDescription": "Stunning images of our villas, spa & tropical paradise.",
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "ImageGallery",
-      "name": "Rumours Luxury Villas Gallery"
+      "name": "Reflections On Rarotonga Gallery"
     }
   },
   {
     "slug": "/reviews",
-    "title": "Guest Reviews | Rumours Luxury Villas Rarotonga",
-    "metaTitle": "Reviews - TripAdvisor Top 1% Luxury Resort Cook Islands",
-    "metaDescription": "Read guest reviews from our 5-star TripAdvisor rated villas. Rated top 1% Best of the Best for luxury in the South Pacific.",
-    "metaTags": ["rumours reviews", "tripadvisor rarotonga", "guest testimonials", "luxury villa reviews"],
+    "title": "Guest Reviews - Reflections On Rarotonga",
+    "metaTitle": "Guest Reviews - Reflections On Rarotonga",
+    "metaDescription": "Read guest reviews from our 5-star rated villas. See what guests say about their luxury experience at Reflections On Rarotonga.",
+    "metaTags": ["reflections reviews", "tripadvisor rarotonga", "guest testimonials", "luxury villa reviews"],
     "openGraph": {
-      "ogTitle": "Guest Reviews | Rumours",
-      "ogDescription": "TripAdvisor top 1% rated. Read what our guests say about their stay.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "Guest Reviews - Reflections On Rarotonga",
+      "ogDescription": "Read what our guests say about their stay at Reflections.",
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "Review",
       "itemReviewed": {
         "@type": "Hotel",
-        "name": "Rumours Luxury Villas"
+        "name": "Reflections On Rarotonga"
       }
     }
   },
   {
     "slug": "/contact",
-    "title": "Contact Us | Rumours Luxury Villas Rarotonga",
-    "metaTitle": "Contact Rumours - Book Your Rarotonga Luxury Villa",
-    "metaDescription": "Contact Rumours Luxury Villas for reservations & enquiries. Phone +682 22551 or email info@rumours-rarotonga.com. Muri Beach, Rarotonga.",
-    "metaTags": ["contact rumours", "rarotonga booking", "villa enquiry", "cook islands resort contact"],
+    "title": "Contact Us - Reflections On Rarotonga",
+    "metaTitle": "Contact Us - Reflections On Rarotonga",
+    "metaDescription": "Contact Reflections On Rarotonga for reservations & enquiries. Phone +682 22551 or email info@reflectionsonrarotonga.com. Tikioki, Rarotonga.",
+    "metaTags": ["contact reflections", "rarotonga booking", "villa enquiry", "cook islands resort contact"],
     "openGraph": {
-      "ogTitle": "Contact Rumours Villas",
+      "ogTitle": "Contact Us - Reflections On Rarotonga",
       "ogDescription": "Get in touch for reservations, enquiries & special requests.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
       "@type": "ContactPage",
-      "name": "Contact Rumours Luxury Villas"
+      "name": "Contact Reflections On Rarotonga"
     }
   },
   {
     "slug": "/terms-conditions",
-    "title": "Terms & Conditions | Rumours Luxury Villas",
-    "metaTitle": "Booking Terms & Conditions - Rumours Rarotonga",
-    "metaDescription": "Read our booking terms, cancellation policy & conditions for staying at Rumours Luxury Villas & Spa, Rarotonga.",
+    "title": "Terms & Conditions - Reflections On Rarotonga",
+    "metaTitle": "Terms & Conditions - Reflections On Rarotonga",
+    "metaDescription": "Read our booking terms, cancellation policy & conditions for staying at Reflections On Rarotonga.",
     "metaTags": ["terms conditions", "booking policy", "cancellation policy"],
     "openGraph": {
-      "ogTitle": "Terms & Conditions",
-      "ogDescription": "Booking terms and policies for Rumours Luxury Villas.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogTitle": "Terms & Conditions - Reflections On Rarotonga",
+      "ogDescription": "Booking terms and policies for Reflections On Rarotonga.",
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -239,7 +252,8 @@
     "openGraph": {
       "ogTitle": "Beachfront Platinum Villa",
       "ogDescription": "Ultimate luxury: spa pool, home theatre, waterfalls & direct lagoon access.",
-      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg"
+      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -267,7 +281,8 @@
     "openGraph": {
       "ogTitle": "Rumours Beachfront Villa",
       "ogDescription": "Romantic beachfront luxury with private pool & spa on Muri Lagoon.",
-      "ogImage": "/attached_assets/beachfront-villa/beachfront-villa-thumbnail.jpg"
+      "ogImage": "/attached_assets/beachfront-villa/beachfront-villa-thumbnail.jpg",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -289,7 +304,8 @@
     "openGraph": {
       "ogTitle": "Beachside Villa One",
       "ogDescription": "Spacious private villa metres from Muri Lagoon. Luxury on a budget.",
-      "ogImage": "/attached_assets/beachside-villa-one/Beachside-Villa-one-1.jpeg"
+      "ogImage": "/attached_assets/beachside-villa-one/Beachside-Villa-one-1.jpeg",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -311,7 +327,8 @@
     "openGraph": {
       "ogTitle": "Beachside Villa Five",
       "ogDescription": "Private pool villa with lagoon glimpses. Luxury steps from the beach.",
-      "ogImage": "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg"
+      "ogImage": "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -333,7 +350,8 @@
     "openGraph": {
       "ogTitle": "Early Bird Deals | Rumours",
       "ogDescription": "Book ahead for 2026 and receive lower rates plus bonus inclusions.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -351,7 +369,8 @@
     "openGraph": {
       "ogTitle": "Last Minute Deals | Rumours",
       "ogDescription": "Discounted rates for bookings within the next month. Grab a deal!",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -369,7 +388,8 @@
     "openGraph": {
       "ogTitle": "Hawaiian Airlines Package",
       "ogDescription": "Free super late checkout for Hawaiian Airlines guests. Book direct.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -387,7 +407,8 @@
     "openGraph": {
       "ogTitle": "7 Night Honeymoon Package",
       "ogDescription": "The perfect romantic getaway: car hire, spa, dinner & more included.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -405,7 +426,8 @@
     "openGraph": {
       "ogTitle": "5 Night Babymoon Package",
       "ogDescription": "Pamper yourselves before the new arrival. Spa package included.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",
@@ -423,7 +445,8 @@
     "openGraph": {
       "ogTitle": "7 Night Elopement Package",
       "ogDescription": "Get married in paradise. Wedding package included with Platinum Villa.",
-      "ogImage": "/attached_assets/image_1764238357417.png"
+      "ogImage": "/attached_assets/image_1764238357417.png",
+      "ogType": "website"
     },
     "schemaJSON": {
       "@context": "https://schema.org",

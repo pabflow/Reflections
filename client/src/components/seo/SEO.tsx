@@ -64,18 +64,26 @@ export function SEO({ slug, title, description, noindex = false }: SEOProps) {
     const baseUrl = window.location.origin;
     updateCanonical(`${baseUrl}${currentPath === '/' ? '' : currentPath}`);
 
-    if (config.openGraph) {
-      updateMetaProperty('og:title', config.openGraph.ogTitle || finalTitle);
-      updateMetaProperty('og:description', config.openGraph.ogDescription || finalDesc);
-      updateMetaProperty('og:url', `${baseUrl}${currentPath}`);
-      if (config.openGraph.ogImage) {
-        const imageUrl = config.openGraph.ogImage.startsWith('http') 
-          ? config.openGraph.ogImage 
-          : `${baseUrl}${config.openGraph.ogImage}`;
-        updateMetaProperty('og:image', imageUrl);
-      }
+    // Open Graph meta tags (Facebook, LinkedIn, WhatsApp)
+    updateMetaProperty('og:title', config.openGraph?.ogTitle || finalTitle);
+    updateMetaProperty('og:description', config.openGraph?.ogDescription || finalDesc);
+    updateMetaProperty('og:url', `${baseUrl}${currentPath === '/' ? '' : currentPath}`);
+    updateMetaProperty('og:type', config.openGraph?.ogType || 'website');
+    updateMetaProperty('og:site_name', 'Reflections On Rarotonga');
+    updateMetaProperty('og:locale', 'en_US');
+    
+    if (config.openGraph?.ogImage) {
+      const imageUrl = config.openGraph.ogImage.startsWith('http') 
+        ? config.openGraph.ogImage 
+        : `${baseUrl}${config.openGraph.ogImage}`;
+      updateMetaProperty('og:image', imageUrl);
+      updateMetaProperty('og:image:width', '1200');
+      updateMetaProperty('og:image:height', '630');
     }
 
+    // Twitter Card meta tags
+    updateMetaName('twitter:card', 'summary_large_image');
+    updateMetaName('twitter:site', '@RumoursVillaSpa');
     updateMetaName('twitter:title', config.openGraph?.ogTitle || finalTitle);
     updateMetaName('twitter:description', config.openGraph?.ogDescription || finalDesc);
     if (config.openGraph?.ogImage) {
