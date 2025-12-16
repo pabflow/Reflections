@@ -76,12 +76,12 @@ export function Hero() {
         <h1 
           ref={titleRef}
           className="heading-style-h1 text-white mb-8 max-w-4xl"
-        >Paradise Found in Rarotonga</h1>
+        >A Private Spa Retreat in Rarotonga</h1>
         
         <p 
           ref={textRef}
           className="text-white/90 text-xl max-w-2xl mb-10 font-light text-left"
-        >Providing Luxury, Privacy and comfort for couples intent on escape</p>
+        >Luxury villas just steps away from the Waterfall Spa — designed for rest, reconnection, and renewal.</p>
         
         <div ref={buttonRef}>
           <StaggerButton 
