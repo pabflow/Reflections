@@ -3,14 +3,17 @@ import { motion, useScroll, useTransform, useSpring, useMotionValue, useAnimatio
 import { cn } from "@/lib/utils";
 
 const images = [
-  "/attached_assets/beachfront-villa/beachfront-villa-1.jpeg",
-  "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg", 
-  "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg",
-  "/attached_assets/Rumours-Fullscreen-Room-Overlooking-Sea_1764323736695.jpg",
-  "/attached_assets/dining-hero.jpg",
-  "/attached_assets/spa_wellness_1764326227613.jpg",
-  "/attached_assets/beachfront-villa/beachfront-villa-4.jpg",
-  "/attached_assets/beachside-villa-one/Beachside-Villa-one-5.jpg"
+  "/attached_assets/Villa/reflections-image-1.webp",
+  "/attached_assets/Villa/reflections-image-2.webp",
+  "/attached_assets/Villa/reflections-image-3.webp",
+  "/attached_assets/Villa/reflections-image-4.webp",
+  "/attached_assets/Villa/reflections-image-5.webp",
+  "/attached_assets/Villa/reflections-image-6.webp",
+  "/attached_assets/Villa/reflections-image-7.webp",
+  "/attached_assets/Villa/reflections-image-8.webp",
+  "/attached_assets/Villa/reflections-image-9.webp",
+  "/attached_assets/Villa/reflections-image-10.webp",
+  "/attached_assets/Villa/reflections-image-11.webp"
 ];
 
 export function GalleryMarquee() {
