@@ -69,7 +69,7 @@ export function Hero() {
           height={1080}
         />
         {/* Overlay with brand color tint */}
-        <div className="hero_overlay absolute inset-0 bg-[#383623b3]" />
+        <div className="hero_overlay absolute inset-0 bg-[#403e1db3]" />
       </div>
       {/* Content */}
       <div className="hero_content-wrapper relative h-full container-large padding-global flex flex-col justify-center items-start text-left z-10 pt-20">
