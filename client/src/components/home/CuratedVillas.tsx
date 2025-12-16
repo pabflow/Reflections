@@ -111,7 +111,7 @@ function SisterVillasCard() {
           {/* Decorative Line */}
           <div className="w-16 h-[1px] bg-hero-foreground/30 mx-auto mb-8" />
           
-          <h3 className="text-hero-foreground mb-6 text-xl md:text-2xl tracking-wide font-medium">
+          <h3 className="heading-style-h4 text-hero-foreground mb-6 text-xl tracking-wide font-medium">
             Want to see more?
           </h3>
           
