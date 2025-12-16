@@ -1,23 +1,8 @@
 [
   {
-    "from": "/about-us/",
-    "to": "/about-us",
+    "from": "/spa/",
+    "to": "/spa",
     "note": "Trailing slash removal"
-  },
-  {
-    "from": "/villas/",
-    "to": "/rumours-villas",
-    "note": "Old villas page to new structure"
-  },
-  {
-    "from": "/dining-options/",
-    "to": "/dining",
-    "note": "Old dining page"
-  },
-  {
-    "from": "/dining-options",
-    "to": "/dining",
-    "note": "Old dining page without slash"
   },
   {
     "from": "/gallery/",
@@ -25,8 +10,8 @@
     "note": "Trailing slash removal"
   },
   {
-    "from": "/reviews/",
-    "to": "/reviews",
+    "from": "/promotions/",
+    "to": "/promotions",
     "note": "Trailing slash removal"
   },
   {
@@ -40,13 +25,48 @@
     "note": "Old contact page without slash"
   },
   {
-    "from": "/promotions/",
-    "to": "/promotions",
+    "from": "/terms-conditions/",
+    "to": "/terms-conditions",
     "note": "Trailing slash removal"
   },
   {
-    "from": "/terms-conditions/",
-    "to": "/terms-conditions",
+    "from": "/about-us/",
+    "to": "/about-us",
+    "note": "Trailing slash removal"
+  },
+  {
+    "from": "/dining-options/",
+    "to": "/dining",
+    "note": "Old dining page"
+  },
+  {
+    "from": "/dining-options",
+    "to": "/dining",
+    "note": "Old dining page without slash"
+  },
+  {
+    "from": "/rarotonga/",
+    "to": "/experience",
+    "note": "Old Rarotonga info page"
+  },
+  {
+    "from": "/rarotonga",
+    "to": "/experience",
+    "note": "Old Rarotonga info page without slash"
+  },
+  {
+    "from": "/email-us-direct/",
+    "to": "/contact",
+    "note": "Old email page to contact"
+  },
+  {
+    "from": "/email-us-direct",
+    "to": "/contact",
+    "note": "Old email page without slash"
+  },
+  {
+    "from": "/reviews/",
+    "to": "/reviews",
     "note": "Trailing slash removal"
   },
   {
@@ -57,177 +77,97 @@
   {
     "from": "/honeymoons",
     "to": "/promotions",
-    "note": "Honeymoons to promotions"
-  },
-  {
-    "from": "/rarotonga/",
-    "to": "/experience",
-    "note": "Old Rarotonga info page"
-  },
-  {
-    "from": "/rarotonga",
-    "to": "/experience",
-    "note": "Old Rarotonga info page"
+    "note": "Honeymoons to promotions without slash"
   },
   {
     "from": "/blogs/",
     "to": "/",
-    "note": "Old blog section - redirect to home"
+    "note": "Old blog section to home"
   },
   {
     "from": "/blogs",
     "to": "/",
-    "note": "Old blog section - redirect to home"
+    "note": "Old blog section without slash"
   },
   {
-    "from": "/email-us-direct/",
-    "to": "/contact",
-    "note": "Old email page to contact"
+    "from": "/dbook/",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
+    "note": "Direct booking link - external redirect"
   },
   {
-    "from": "/email-us-direct",
-    "to": "/contact",
-    "note": "Old email page to contact"
+    "from": "/dbook",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
+    "note": "Direct booking link without slash"
   },
   {
-    "from": "/portfolio-item/1-beachfront-platinum-villa/",
-    "to": "/villas/beachfront-platinum-villa",
-    "note": "Old villa URL structure"
+    "from": "/dbook-april-2023/",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
+    "note": "Old April 2023 booking page"
   },
   {
-    "from": "/portfolio-item/1-beachfront-platinum-villa",
-    "to": "/villas/beachfront-platinum-villa",
-    "note": "Old villa URL structure"
-  },
-  {
-    "from": "/portfolio-item/2-beach-front-romance-villa/",
-    "to": "/villas/rumours-beachfront-villa",
-    "note": "Old villa URL structure"
-  },
-  {
-    "from": "/portfolio-item/2-beach-front-romance-villa",
-    "to": "/villas/rumours-beachfront-villa",
-    "note": "Old villa URL structure"
+    "from": "/dbook-april-2023",
+    "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
+    "note": "Old April 2023 booking page without slash"
   },
   {
     "from": "/portfolio-item/3-beach-front-villa/",
-    "to": "/villas/rumours-beachfront-villa",
+    "to": "/villas/reflections-luxury-villa",
     "note": "Old villa URL structure"
   },
   {
     "from": "/portfolio-item/3-beach-front-villa",
-    "to": "/villas/rumours-beachfront-villa",
-    "note": "Old villa URL structure"
+    "to": "/villas/reflections-luxury-villa",
+    "note": "Old villa URL without slash"
   },
   {
-    "from": "/portfolio-item/4-beach-side-romance-villa-one/",
-    "to": "/villas/rumours-beachside-villa-one",
-    "note": "Old villa URL structure"
+    "from": "/portfolio-items/villa/",
+    "to": "/our-villas",
+    "note": "Old portfolio villas page"
   },
   {
-    "from": "/portfolio-item/4-beach-side-romance-villa-one",
-    "to": "/villas/rumours-beachside-villa-one",
-    "note": "Old villa URL structure"
+    "from": "/portfolio-items/villa",
+    "to": "/our-villas",
+    "note": "Old portfolio villas page without slash"
   },
   {
-    "from": "/portfolio-item/5-beach-side-romance-villa-five/",
-    "to": "/villas/rumours-beachside-villa-five",
-    "note": "Old villa URL structure"
-  },
-  {
-    "from": "/portfolio-item/5-beach-side-romance-villa-five",
-    "to": "/villas/rumours-beachside-villa-five",
-    "note": "Old villa URL structure"
-  },
-  {
-    "from": "/portfolio-item/early-bird-deals/",
-    "to": "/promotions/packages/early-bird-deals",
-    "note": "Old promotion URL"
-  },
-  {
-    "from": "/portfolio-item/early-bird-deals",
-    "to": "/promotions/packages/early-bird-deals",
-    "note": "Old promotion URL"
-  },
-  {
-    "from": "/portfolio-item/last-minute-deals/",
-    "to": "/promotions/packages/last-minute-deals",
-    "note": "Old promotion URL"
-  },
-  {
-    "from": "/portfolio-item/last-minute-deals",
-    "to": "/promotions/packages/last-minute-deals",
-    "note": "Old promotion URL"
-  },
-  {
-    "from": "/portfolio-item/hawaiian-air-special/",
-    "to": "/promotions/packages/hawaiian-airlines-package-deal",
-    "note": "Old Hawaiian Airlines promotion"
-  },
-  {
-    "from": "/portfolio-item/hawaiian-air-special",
-    "to": "/promotions/packages/hawaiian-airlines-package-deal",
-    "note": "Old Hawaiian Airlines promotion"
-  },
-  {
-    "from": "/portfolio-item/7-night-honeymoon-package/",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old honeymoon package URL"
-  },
-  {
-    "from": "/portfolio-item/7-night-honeymoon-package",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old honeymoon package URL"
-  },
-  {
-    "from": "/portfolio-item/2-platinum-villa-7-night-honeymoon-package/",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old platinum honeymoon package"
-  },
-  {
-    "from": "/portfolio-item/2-platinum-villa-7-night-honeymoon-package",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old platinum honeymoon package"
-  },
-  {
-    "from": "/portfolio-item/5-beachside-villa-7-night-honeymoon-package/",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old beachside honeymoon package"
-  },
-  {
-    "from": "/portfolio-item/5-beachside-villa-7-night-honeymoon-package",
-    "to": "/promotions/special-occasions/7-night-honeymoon-package",
-    "note": "Old beachside honeymoon package"
-  },
-  {
-    "from": "/portfolio-item/babymoon-package/",
-    "to": "/promotions/special-occasions/5-night-babymoon-package",
-    "note": "Old babymoon package URL"
-  },
-  {
-    "from": "/portfolio-item/babymoon-package",
-    "to": "/promotions/special-occasions/5-night-babymoon-package",
-    "note": "Old babymoon package URL"
-  },
-  {
-    "from": "/portfolio-item/elopement-package/",
-    "to": "/promotions/special-occasions/7-night-elopement-package",
-    "note": "Old elopement package URL"
-  },
-  {
-    "from": "/portfolio-item/elopement-package",
-    "to": "/promotions/special-occasions/7-night-elopement-package",
-    "note": "Old elopement package URL"
-  },
-  {
-    "from": "/portfolio-item/media-clip-luxury-travel-style-magazine/",
+    "from": "/team-member-jone/",
     "to": "/about-us",
-    "note": "Old media page to about"
+    "note": "Team member page to about"
   },
   {
-    "from": "/portfolio-item/media-clip-luxury-travel-style-magazine",
+    "from": "/team-member-jone",
     "to": "/about-us",
-    "note": "Old media page to about"
+    "note": "Team member page without slash"
+  },
+  {
+    "from": "/team-member-toni/",
+    "to": "/about-us",
+    "note": "Team member page to about"
+  },
+  {
+    "from": "/team-member-toni",
+    "to": "/about-us",
+    "note": "Team member page without slash"
+  },
+  {
+    "from": "/booking-com-rates-us-9-4-10/",
+    "to": "/reviews",
+    "note": "Old booking.com rates post to reviews"
+  },
+  {
+    "from": "/booking-com-rates-us-9-4-10",
+    "to": "/reviews",
+    "note": "Old booking.com rates post without slash"
+  },
+  {
+    "from": "/01-returning-guests/",
+    "to": "/",
+    "note": "Old returning guests post to home"
+  },
+  {
+    "from": "/01-returning-guests",
+    "to": "/",
+    "note": "Old returning guests post without slash"
   },
   {
     "from": "/Book",
@@ -238,20 +178,5 @@
     "from": "/book",
     "to": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y",
     "note": "Direct booking link - external redirect"
-  },
-  {
-    "from": "/accommodation",
-    "to": "/rumours-villas",
-    "note": "Legacy URL structure update"
-  },
-  {
-    "from": "/waterfall-spa",
-    "to": "/spa",
-    "note": "Shortened URL for better UX"
-  },
-  {
-    "from": "/rates",
-    "to": "/rumours-villas",
-    "note": "Rates now included in villas page"
   }
 ]
