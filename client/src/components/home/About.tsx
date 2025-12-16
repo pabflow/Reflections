@@ -8,7 +8,7 @@ import { Section } from "@/components/layout/system/Section";
 import { useWordsRotateIn, useLinesFadeIn, useMaskRollOut } from "@/hooks/use-gsap-animations";
 import { StaggerButton } from "@/components/ui/stagger-button";
 
-import Spa_Waiting_Room from "@assets/Spa Waiting Room.jpg";
+import Spa_Waiting_Room from "@assets/Spa/Spa Waiting Room.jpg";
 
 function Counter({ value, suffix = "" }: { value: number; suffix?: string }) {
   const ref = useRef(null);
