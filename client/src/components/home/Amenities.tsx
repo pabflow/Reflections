@@ -13,7 +13,7 @@ const amenitiesImages = [
   },
   {
     title: "Dining",
-    desc: "Experience exquisite flavors with our in-villa dining options and local culinary recommendations.",
+    desc: "Savor exquisite flavors with in-villa dining and curated local culinary experiences.",
     img: "/attached_assets/dining/dining.jpg",
     link: "/dining" 
   }
