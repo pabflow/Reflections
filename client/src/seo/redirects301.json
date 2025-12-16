@@ -46,12 +46,12 @@
   },
   {
     "from": "/rarotonga/",
-    "to": "/experience",
+    "to": "/about-us",
     "note": "Old Rarotonga info page"
   },
   {
     "from": "/rarotonga",
-    "to": "/experience",
+    "to": "/about-us",
     "note": "Old Rarotonga info page without slash"
   },
   {
