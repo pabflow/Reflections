@@ -56,18 +56,14 @@ function VillaItem({ villa, index }: { villa: any, index: number }) {
 }
 
 export default function Villas({ category }: VillasPageProps) {
-  const filteredVillas = category 
-    ? villasData.filter(v => v.category === category)
-    : villasData;
-
-  const title = category === "Reflections" ? "Reflections Villas" : "Rumours Villas";
+  const filteredVillas = villasData;
 
   return (
     <div className="bg-background">
       <PageHeader 
-        title={title}
+        title="Our Villa"
         subtitle="Luxury Accommodation"
-        backgroundImage="/attached_assets/villas-hero.jpg"
+        backgroundImage="/attached_assets/Villa/reflections-image-1.webp"
       />
       
       <Section className="py-32 lg:py-40">

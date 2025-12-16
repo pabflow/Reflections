@@ -39,7 +39,7 @@ export default function VillaDetail() {
   const [match, params] = useRoute("/villas/:slug");
   const slug = params?.slug;
   const villa = villasData.find(v => v.slug === slug);
-  const otherVillas = villasData.filter(v => v.slug !== slug).slice(0, 3);
+  const bookingUrl = (villa as any)?.booking_url || "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y";
   
   // Lightbox State
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -242,10 +242,10 @@ export default function VillaDetail() {
                     </div>
                     <div className="flex flex-col gap-2 pl-4 border-l-2 border-primary/30">
                         <p className="text-xs text-muted-foreground italic">
-                            NZ Dollar /night for two people
+                            {(villa as any).rates_info?.base_rate || "NZ Dollar /night for two people"}
                         </p>
                         <p className="text-xs text-muted-foreground italic">
-                            $150/night per extra guest
+                            {(villa as any).rates_info?.extra_person || "$100/night per extra guest"}
                         </p>
                     </div>
                   </div>
@@ -257,7 +257,7 @@ export default function VillaDetail() {
                       </div>
                       <StaggerButton 
                         text="Check Availability" 
-                        href="https://bookings.asiatravel.com/booking?hotelId=8168"
+                        href={bookingUrl}
                         variant="dark"
                         className="w-full justify-center"
                         target="_blank"
@@ -352,7 +352,7 @@ export default function VillaDetail() {
               <div className="flex justify-center mt-12">
                 <StaggerButton 
                   text="Check Availability" 
-                  href="https://bookings.asiatravel.com/booking?hotelId=8168"
+                  href={bookingUrl}
                   variant="dark"
                   target="_blank"
                 />
@@ -363,31 +363,6 @@ export default function VillaDetail() {
       )}
       {/* Testimonials Section */}
       <Testimonials />
-      {/* Other Villas Slider */}
-      <Section spacing="large" className="bg-background border-t border-border">
-        <Container size="large">
-            <div className="mb-12">
-                <h2 className="text-2xl md:text-3xl font-serif font-medium">You May Also Like</h2>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                {otherVillas.map(other => (
-                    <Link key={other.id} href={`/villas/${other.slug}`} className="group block">
-                        <div className="aspect-[4/3] overflow-hidden mb-4 rounded-sm relative">
-                            <img src={other.thumbnail} alt={other.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                        </div>
-                        <h3 className="text-xl font-serif font-medium mb-2 group-hover:text-primary transition-colors truncate w-full">{other.name}</h3>
-                    </Link>
-                ))}
-            </div>
-            <div className="flex justify-center mt-12">
-                <StaggerButton 
-                  text="View All Villas" 
-                  href="/rumours-villas"
-                  variant="dark"
-                />
-            </div>
-        </Container>
-      </Section>
       {/* Special Promotions Carousel */}
       <Section spacing="large" className="bg-surface-alt">
          <Container size="large">

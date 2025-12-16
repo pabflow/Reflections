@@ -1,237 +1,66 @@
 [
   {
-    "id": "platinum",
-    "slug": "beachfront-platinum-villa",
-    "name": "Beachfront Platinum Villa",
-    "category": "Rumours",
-    "price": 2300,
-    "price_note": "NZ$2300/night for two people",
+    "id": "reflections-villa",
+    "slug": "reflections-luxury-villa",
+    "name": "Reflections Luxury Villa",
+    "category": "Reflections",
+    "price": 1500,
+    "price_note": "NZ$1,500/night for two people",
     "guests": 2,
     "max_guests": 5,
-    "size": "200m²",
-    "short_description": "This villa sets the standard for high class luxury villa accommodation in Rarotonga.",
-    "description": "This villa sets the standard for high class luxury villa accommodation in Rarotonga. Designed for those who demand the very best, the Platinum Villa offers a level of luxury and privacy that is unmatched.",
-    "thumbnail": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg",
+    "size": "Two Levels",
+    "short_description": "A luxurious two-level villa with private pool, just steps from beautiful southern Muri Lagoon and the Waterfall Spa.",
+    "description": "Our two-level luxury villa offers the perfect retreat for rest and renewal. Set in tropical gardens with a private swimming pool and waterfall features, you're only steps from beautiful southern Muri Lagoon and world-famous snorkeling at Fruits of Rarotonga. The Waterfall Spa is just moments away for your wellness journey.",
+    "thumbnail": "/attached_assets/Villa/reflections-image-10.webp",
     "gallery": [
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg",
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum2.jpg",
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum3.jpg",
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum4.jpg",
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum5.jpg",
-      "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum6.jpg"
+      "/attached_assets/Villa/reflections-image-1.webp",
+      "/attached_assets/Villa/reflections-image-2.webp",
+      "/attached_assets/Villa/reflections-image-3.webp",
+      "/attached_assets/Villa/reflections-image-4.webp",
+      "/attached_assets/Villa/reflections-image-5.webp",
+      "/attached_assets/Villa/reflections-image-6.webp",
+      "/attached_assets/Villa/reflections-image-7.webp",
+      "/attached_assets/Villa/reflections-image-8.webp",
+      "/attached_assets/Villa/reflections-image-9.webp",
+      "/attached_assets/Villa/reflections-image-10.webp",
+      "/attached_assets/Villa/reflections-image-11.webp"
     ],
     "features": {
       "interior": [
-        "Two bedrooms, four poster super king canopied beds",
-        "Fully air-conditioned or fan options",
+        "Two bedrooms with option of two super-king beds or one super-king bed and two singles",
+        "Fully air-conditioned with fan options",
         "Two bathrooms, two basins, bidet, toilet, marble, hand carved mirrors with Italian fittings",
-        "Huge glass dome ceilings in showers, circular showers with twin shower heads",
-        "Canopied full length Day Bed",
-        "Personal Movie Theatre – 2.5 metre screen and sound system",
-        "Hydraulically lifting 55″ TV",
-        "Fully equipped kitchen with Italian granite bench tops",
-        "Coffee machine",
-        "Rumours hand painted dinnerware"
-      ],
-      "exterior": [
-        "Gated private courtyard, private swimming pool, tropical gardens and water features",
-        "Waterfalls off rocks flowing into the pool either side of entrance bridge",
-        "Hot bubbling Spa pool",
-        "Breathtaking views",
-        "Huge decks both lagoon side and pool side of villa",
-        "Large Barbecue",
-        "Outdoor showers",
-        "Sun-loungers front and rear",
-        "Outdoor dining tables and chairs",
-        "Personal kayaks",
-        "Only steps to the lagoon edge"
-      ],
-      "inclusions": [
-        "VIP Return airport transfers, Welcome floral neck ei’s",
-        "Welcome flowers, gift basket & wine",
-        "Daily delivered continental breakfast platter",
-        "Personal kayaks",
-        "Free use of snorkeling gear",
-        "Free local phone calls",
-        "Free unlimited WIFI"
-      ]
-    },
-    "rates_info": {
-      "base_rate": "NZ$2300/night for two people",
-      "extra_person": "NZ$150/night for each extra person ($100/night for 5th guest on foldout bed)",
-      "max_people": "Maximum five people"
-    }
-  },
-  {
-    "id": "beachfront",
-    "slug": "rumours-beachfront-villa",
-    "name": "Rumours Beachfront Villa",
-    "category": "Rumours",
-    "price": 1800,
-    "price_note": "NZ$1800/night for two people",
-    "guests": 2,
-    "max_guests": 5,
-    "size": "150m²",
-    "short_description": "These villas set the scene perfectly for a romantic holiday in a top class tropical island luxury setting.",
-    "description": "These villas set the scene perfectly for a romantic holiday in a top class tropical island luxury setting. Experience the ultimate in beachfront living with direct access to Muri Lagoon.",
-    "thumbnail": "/attached_assets/beachfront-villa/beachfront-villa-thumbnail.jpg",
-    "gallery": [
-      "/attached_assets/beachfront-villa/beachfront-villa-thumbnail.jpg",
-      "/attached_assets/beachfront-villa/beachfront-villa-1.jpeg",
-      "/attached_assets/beachfront-villa/beachfront-villa-2.jpeg",
-      "/attached_assets/beachfront-villa/beachfront-villa-3.jpeg",
-      "/attached_assets/beachfront-villa/beachfront-villa-4.jpg",
-      "/attached_assets/beachfront-villa/beachfront-villa-5.jpg"
-    ],
-    "features": {
-      "interior": [
-        "Two bedrooms with each having four poster superking canopied beds",
-        "Two bathrooms with each having two basins, bidet, toilet, marble, hand carved mirrors, Italian fittings",
-        "A shower for two",
-        "Canopied full length Day Bed",
+        "Large showers with twin shower heads",
         "46 inch TV with audio/visual system",
         "Fully equipped kitchen",
-        "Rumours Rarotonga hand-painted dinnerware",
-        "Marble floors, air conditioning and fans",
-        "Coffee machine",
-        "Automatic washing machine"
+        "Coffee machine"
       ],
       "exterior": [
         "Gated private courtyard with private swimming pool set in tropical gardens and water features",
         "Waterfalls off natural rock flowing into the pool",
-        "Hot bubbling Spa pool set in your private courtyard",
-        "Huge decks both lagoon side and pool side of villa",
-        "Barbecues",
-        "Sun-loungers, on both front and rear decks",
-        "Outdoor dining tables and chairs",
-        "Kayaks waiting for you at the edge of the lagoon side deck",
-        "Only a few steps from your accommodation to the edge of Rarotonga’s beautiful Muri Lagoon"
-      ],
-      "inclusions": [
-        "VIP return airport transfers including welcome fresh flower neck ei’s",
-        "Welcome flowers, gift basket & bubbly",
-        "Daily delivered continental breakfast",
-        "Your own private kayaks",
-        "Complementary use of snorkeling gear",
-        "FREE local phone calls",
-        "Free unlimited WIFI"
-      ]
-    },
-    "rates_info": {
-      "base_rate": "NZ$1,800/night for two people",
-      "extra_person": "NZ$150/night for each extra person ($100/night for 5th guest on daybed)",
-      "max_people": "Maximum five people"
-    }
-  },
-  {
-    "id": "villa-one",
-    "slug": "rumours-beachside-villa-one",
-    "name": "Rumours Beachside Villa One",
-    "category": "Rumours",
-    "price": 1250,
-    "price_note": "NZ$1250/night for two people",
-    "guests": 2,
-    "max_guests": 5,
-    "size": "140m²",
-    "short_description": "Villa One is the larger of our two beachside villas, offering complete privacy and luxury.",
-    "description": "Villa One is the larger of our two beachside villas, but does not have any view of the beach. Only metres though to the beach from completely private courtyard. Cook Island Villas that provide luxury on a budget with the same 5 star attention to detail as beachfront villas.",
-    "thumbnail": "/attached_assets/beachside-villa-one/Beachside-Villa-one-1.jpeg",
-    "gallery": [
-      "/attached_assets/beachside-villa-one/Beachside-Villa-one-1.jpeg",
-      "/attached_assets/beachside-villa-one/Beachside-Villa-one-2.jpg",
-      "/attached_assets/beachside-villa-one/Beachside-Villa-one-3.jpg",
-      "/attached_assets/beachside-villa-one/Beachside-Villa-one-4.jpg"
-    ],
-    "features": {
-      "interior": [
-        "Two bedrooms – both having super king four poster canopied beds",
-        "Fully air-conditioned with fan options",
-        "Two bathrooms two basins, bidet, Italian fittings",
-        "Glass showers with twin shower heads",
-        "High quality furniture and furnishings",
-        "46 inch TV with audo/visual system",
-        "Fully equipped kitchen",
-        "Coffee machine"
-      ],
-      "exterior": [
-        "Gated private courtyard with private swimming pool set in tropical gardens",
-        "Waterfalls off natural rock flowing into the pool",
         "Decks both lagoon side and pool side of villa",
         "Barbecue",
-        "Sun-loungers, on both front and rear decks",
+        "Sun loungers",
         "Outdoor dining tables and chairs",
         "Personal kayaks",
-        "Only a few steps to Muri Lagoon edge"
+        "Only a few steps onto the beach of beautiful southern Muri Lagoon",
+        "A stroll to world famous snorkeling by Fruits of Rarotonga"
       ],
       "inclusions": [
-        "VIP return airport transfers and welcome fresh flower neck ei’s",
+        "Return airport transfers and welcome fresh flower neck Ei's",
         "Welcome flowers, gift basket & bubbly",
-        "Daily delivered continental breakfast platter",
+        "Breakfast starter pack",
         "Your own private kayaks",
-        "Complementary use of snorkeling gear",
-        "FREE local phone calls",
-        "Free unlimited WIFI"
+        "Complimentary use of snorkeling gear",
+        "Free local phone calls",
+        "Free unlimited wifi"
       ]
     },
     "rates_info": {
-      "base_rate": "NZ$1250/night for two people",
-      "extra_person": "NZ$150/night for each extra person ($100/night for 5th guest on daybed)",
-      "max_people": "Maximum five people"
-    }
-  },
-  {
-    "id": "villa-five",
-    "slug": "rumours-beachside-villa-five",
-    "name": "Rumours Beachside Villa Five",
-    "category": "Rumours",
-    "price": 1250,
-    "price_note": "NZ$1250/night for two people",
-    "guests": 4,
-    "max_guests": 5,
-    "size": "180m²",
-    "short_description": "Villa Five is the smaller of our two beachside villas, but does have a limited view of the beach/lagoon.",
-    "description": "Villa Five is the smaller of our two beachside villas, but does have a limited view of the beach/lagoon. Only a few steps to the beach from very private villa. Cook Island Villas that provide luxury on a budget with the same 5 star attention to detail as beachfront villas.",
-    "thumbnail": "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg",
-    "gallery": [
-      "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg",
-      "/attached_assets/beachside-villa-five/beachside-villa-five-2.jpg",
-      "/attached_assets/beachside-villa-five/beachside-villa-five-4.jpg"
-    ],
-    "features": {
-      "interior": [
-        "Two bedrooms – both having super king four poster canopied beds",
-        "Fully air-conditioned with fan options",
-        "Two bathrooms two basins, bidet, Italian fittings",
-        "Glass showers with twin shower heads",
-        "High quality furniture and furnishings",
-        "46 inch TV with audio/visual system",
-        "Fully equipped kitchen",
-        "Coffee machine"
-      ],
-      "exterior": [
-        "Gated private courtyard with private swimming pool set in tropical gardens",
-        "Waterfalls off natural rock flowing into the pool",
-        "Decks both lagoon side and pool side of villa",
-        "Barbecue",
-        "Sun-loungers",
-        "Outdoor dining tables and chairs",
-        "Personal kayaks",
-        "Only a few steps to Muri Lagoon edge"
-      ],
-      "inclusions": [
-        "VIP return airport transfers and welcome fresh flower neck ei’s",
-        "Welcome flowers, gift basket & bubbly",
-        "Daily delivered continental breakfast platter",
-        "Your own private kayaks",
-        "Complementary use of snorkeling gear",
-        "FREE local phone calls",
-        "Free unlimited WIFI"
-      ]
+      "base_rate": "NZ$1,500/night for two people",
+      "extra_person": "NZ$100/night for each extra person",
+      "max_people": "Maximum five people (roll-out bed available for 5th guest)"
     },
-    "rates_info": {
-      "base_rate": "NZ$1250/night for two people",
-      "extra_person": "NZ$150/night for each extra person ($100/night for 5th guest on foldout bed)",
-      "max_people": "Maximum five people"
-    }
+    "booking_url": "https://bookdirect.prenohq.com/inst/#home?propertyId=223IjUTh6FO0dhvKpxOTE3OCI=&JDRN=Y"
   }
 ]
