@@ -47,7 +47,7 @@ function Router() {
           <Route path="/rumours-villas">
             <Villas category="Rumours" />
           </Route>
-          <Route path="/reflections-villas">
+          <Route path="/our-villas">
             <Villas category="Reflections" />
           </Route>
           <Route path="/villas/:slug" component={VillaDetail} />
