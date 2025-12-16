@@ -99,7 +99,7 @@ function SisterVillasCard() {
       href="https://www.rumours-rarotonga.com" 
       target="_blank" 
       rel="noopener noreferrer"
-      className="group cursor-pointer block w-full min-h-[600px] relative overflow-hidden isolate bg-[#3D4A3A]"
+      className="group cursor-pointer block w-full min-h-[600px] relative overflow-hidden isolate bg-[#3D4A3A] border border-hero-foreground/10"
     >
       {/* Background Pattern/Texture */}
       <div className="absolute inset-0 opacity-10">
@@ -112,8 +112,8 @@ function SisterVillasCard() {
           {/* Decorative Line */}
           <div className="w-16 h-[1px] bg-hero-foreground/30 mx-auto mb-8" />
           
-          <h3 className="heading-style-h3 text-hero-foreground mb-6 text-2xl md:text-3xl tracking-wide font-medium">
-            Explore Our Sister Villas at Rumours
+          <h3 className="text-hero-foreground mb-6 text-xl md:text-2xl tracking-wide font-medium">
+            Want to see more?
           </h3>
           
           <p className="text-sm text-hero-foreground/60 mb-8 font-light">
@@ -129,8 +129,6 @@ function SisterVillasCard() {
         </div>
       </div>
       
-      {/* Border Effect on Hover */}
-      <div className="absolute inset-0 border border-hero-foreground/0 group-hover:border-hero-foreground/10 transition-colors duration-500 pointer-events-none" />
-    </a>
+          </a>
   );
 }
