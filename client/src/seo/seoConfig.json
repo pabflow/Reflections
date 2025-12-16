@@ -1,0 +1,435 @@
+[
+  {
+    "slug": "/",
+    "title": "Rumours Luxury Villas & Spa | Rarotonga Cook Islands",
+    "metaTitle": "Rumours Luxury Villas - 5-Star Beachfront Villas Rarotonga",
+    "metaDescription": "Experience world-class luxury at Rumours Luxury Villas & Spa in Rarotonga. Private beachfront villas with pools on Muri Lagoon. Top 1% TripAdvisor.",
+    "metaTags": ["luxury villas rarotonga", "cook islands accommodation", "beachfront villa", "private pool villa", "muri lagoon"],
+    "openGraph": {
+      "ogTitle": "Rumours Luxury Villas & Spa | Rarotonga",
+      "ogDescription": "5-star beachfront villas with private pools on Muri Lagoon. Award-winning spa. Top 1% TripAdvisor.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "Rumours Luxury Villas & Spa",
+      "image": "/attached_assets/image_1764238357417.png",
+      "description": "World-class luxury beachfront villas with private pools on Muri Lagoon, Rarotonga.",
+      "starRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Main Road, Muri Beach",
+        "addressLocality": "Rarotonga",
+        "addressCountry": "Cook Islands"
+      },
+      "telephone": "+682-22551",
+      "priceRange": "NZ$1250 - NZ$2300"
+    }
+  },
+  {
+    "slug": "/rumours-villas",
+    "title": "Rumours Villas | Luxury Beachfront Accommodation Rarotonga",
+    "metaTitle": "Rumours Villas - Private Pool Villas on Muri Lagoon",
+    "metaDescription": "Choose from Platinum, Beachfront & Beachside villas. All with private pools, daily breakfast & VIP transfers. Book direct for best rates.",
+    "metaTags": ["rumours villas", "beachfront villa", "muri lagoon accommodation", "rarotonga resort"],
+    "openGraph": {
+      "ogTitle": "Rumours Luxury Villas Collection",
+      "ogDescription": "Private pool villas on Muri Lagoon. Platinum, Beachfront & Beachside options.",
+      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Rumours Villas Collection",
+      "description": "Luxury private pool villas at Rumours, Rarotonga"
+    }
+  },
+  {
+    "slug": "/reflections-villas",
+    "title": "Reflections Villas | Garden & Beachfront Villas Rarotonga",
+    "metaTitle": "Reflections Villas - Award-Winning Spa Villas Rarotonga",
+    "metaDescription": "Reflections Villas feature direct access to our award-winning Waterfall Spa. Garden & Beachfront options with private pools.",
+    "metaTags": ["reflections villas", "spa villa", "rarotonga accommodation", "waterfall spa"],
+    "openGraph": {
+      "ogTitle": "Reflections Villas at Rumours",
+      "ogDescription": "Spa-adjacent villas with private pools and award-winning treatments.",
+      "ogImage": "/attached_assets/image_1764238329234.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "Reflections Villas Collection"
+    }
+  },
+  {
+    "slug": "/spa",
+    "title": "Waterfall Spa | Award-Winning Day Spa Rarotonga",
+    "metaTitle": "Waterfall Spa Rarotonga - World Luxury Spa Award Winner",
+    "metaDescription": "Multi award-winning Waterfall Spa in Rarotonga. Vichy showers, couples massages, organic treatments. Preferential rates for villa guests.",
+    "metaTags": ["waterfall spa", "rarotonga spa", "couples massage", "day spa cook islands"],
+    "openGraph": {
+      "ogTitle": "Waterfall Spa | Rumours Rarotonga",
+      "ogDescription": "World Luxury Spa Award winner. Tropical treatments in a stunning waterfall setting.",
+      "ogImage": "/attached_assets/image_1764238448411.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "DaySpa",
+      "name": "Waterfall Spa",
+      "description": "Award-winning day spa at Rumours Luxury Villas, Rarotonga",
+      "telephone": "+682-58645",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rarotonga",
+        "addressCountry": "Cook Islands"
+      }
+    }
+  },
+  {
+    "slug": "/dining",
+    "title": "Dining Options | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Dining at Rumours - Daily Breakfast & Island Platters",
+    "metaDescription": "Daily continental breakfast delivered to your villa. Island grazing platters available. Nearby restaurant recommendations and bookings arranged.",
+    "metaTags": ["rarotonga dining", "villa breakfast", "island platter", "cook islands food"],
+    "openGraph": {
+      "ogTitle": "Dining at Rumours Villas",
+      "ogDescription": "Daily breakfast delivery, island platters & nearby restaurant recommendations.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "FoodService",
+      "name": "Rumours Villa Dining",
+      "description": "Continental breakfast and island platters for villa guests"
+    }
+  },
+  {
+    "slug": "/experience",
+    "title": "Rarotonga Experience | Things to Do Cook Islands",
+    "metaTitle": "Rarotonga Activities & Experiences - Cook Islands Guide",
+    "metaDescription": "Discover Rarotonga's crystal lagoons, tropical islands & local culture. Snorkeling, kayaking, island tours & more. Your Cook Islands adventure awaits.",
+    "metaTags": ["rarotonga activities", "cook islands things to do", "muri lagoon", "island tours"],
+    "openGraph": {
+      "ogTitle": "Experience Rarotonga",
+      "ogDescription": "Crystal lagoons, tropical adventures & authentic Cook Islands culture.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "TouristDestination",
+      "name": "Rarotonga, Cook Islands",
+      "description": "Tropical paradise in the South Pacific"
+    }
+  },
+  {
+    "slug": "/about-us",
+    "title": "About Us | Rumours Luxury Villas & Spa Rarotonga",
+    "metaTitle": "About Rumours - 5-Star Luxury Resort Cook Islands",
+    "metaDescription": "World-class luxury on Muri Lagoon since 2005. Adult-only beachfront villas with private pools. Voted top 1% of South Pacific luxury resorts.",
+    "metaTags": ["about rumours", "luxury resort rarotonga", "muri lagoon resort", "cook islands hotel"],
+    "openGraph": {
+      "ogTitle": "About Rumours Luxury Villas",
+      "ogDescription": "World-class luxury, warm service & unforgettable memories on Muri Lagoon.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About Rumours Luxury Villas"
+    }
+  },
+  {
+    "slug": "/promotions",
+    "title": "Specials & Packages | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Rarotonga Deals - Honeymoon, Babymoon & Early Bird Packages",
+    "metaDescription": "Exclusive deals on luxury villa stays. Honeymoon packages, early bird discounts & last minute specials. Book direct for bonus inclusions.",
+    "metaTags": ["rarotonga deals", "honeymoon package", "villa specials", "cook islands offers"],
+    "openGraph": {
+      "ogTitle": "Specials & Packages | Rumours",
+      "ogDescription": "Exclusive villa packages including honeymoon, babymoon & early bird deals.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "OfferCatalog",
+      "name": "Rumours Special Packages"
+    }
+  },
+  {
+    "slug": "/gallery",
+    "title": "Photo Gallery | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Gallery - Luxury Villas & Muri Lagoon Photos",
+    "metaDescription": "Browse photos of our luxury villas, Muri Lagoon views, Waterfall Spa & tropical surroundings. See why we're rated top 1% in the South Pacific.",
+    "metaTags": ["rarotonga photos", "villa gallery", "muri lagoon pictures", "cook islands resort"],
+    "openGraph": {
+      "ogTitle": "Rumours Photo Gallery",
+      "ogDescription": "Stunning images of our villas, spa & Muri Lagoon paradise.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      "name": "Rumours Luxury Villas Gallery"
+    }
+  },
+  {
+    "slug": "/reviews",
+    "title": "Guest Reviews | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Reviews - TripAdvisor Top 1% Luxury Resort Cook Islands",
+    "metaDescription": "Read guest reviews from our 5-star TripAdvisor rated villas. Rated top 1% Best of the Best for luxury in the South Pacific.",
+    "metaTags": ["rumours reviews", "tripadvisor rarotonga", "guest testimonials", "luxury villa reviews"],
+    "openGraph": {
+      "ogTitle": "Guest Reviews | Rumours",
+      "ogDescription": "TripAdvisor top 1% rated. Read what our guests say about their stay.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Review",
+      "itemReviewed": {
+        "@type": "Hotel",
+        "name": "Rumours Luxury Villas"
+      }
+    }
+  },
+  {
+    "slug": "/contact",
+    "title": "Contact Us | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Contact Rumours - Book Your Rarotonga Luxury Villa",
+    "metaDescription": "Contact Rumours Luxury Villas for reservations & enquiries. Phone +682 22551 or email info@rumours-rarotonga.com. Muri Beach, Rarotonga.",
+    "metaTags": ["contact rumours", "rarotonga booking", "villa enquiry", "cook islands resort contact"],
+    "openGraph": {
+      "ogTitle": "Contact Rumours Villas",
+      "ogDescription": "Get in touch for reservations, enquiries & special requests.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Rumours Luxury Villas"
+    }
+  },
+  {
+    "slug": "/terms-conditions",
+    "title": "Terms & Conditions | Rumours Luxury Villas",
+    "metaTitle": "Booking Terms & Conditions - Rumours Rarotonga",
+    "metaDescription": "Read our booking terms, cancellation policy & conditions for staying at Rumours Luxury Villas & Spa, Rarotonga.",
+    "metaTags": ["terms conditions", "booking policy", "cancellation policy"],
+    "openGraph": {
+      "ogTitle": "Terms & Conditions",
+      "ogDescription": "Booking terms and policies for Rumours Luxury Villas.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Terms & Conditions"
+    }
+  },
+  {
+    "slug": "/villas/beachfront-platinum-villa",
+    "title": "Beachfront Platinum Villa | Rumours Rarotonga",
+    "metaTitle": "Platinum Villa - Ultimate Luxury Beachfront Rarotonga",
+    "metaDescription": "Our flagship 2-bedroom villa with spa pool, home theatre & lagoon views. From NZ$2300/night. Private pool, waterfall & VIP inclusions.",
+    "metaTags": ["platinum villa", "luxury beachfront", "rarotonga villa", "private spa pool"],
+    "openGraph": {
+      "ogTitle": "Beachfront Platinum Villa",
+      "ogDescription": "Ultimate luxury: spa pool, home theatre, waterfalls & direct lagoon access.",
+      "ogImage": "/attached_assets/beachfront-platinum-villa/beachfront-villa-platinum1.jpg"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "HotelRoom",
+      "name": "Beachfront Platinum Villa",
+      "description": "This villa sets the standard for high class luxury villa accommodation in Rarotonga.",
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "maxValue": 5
+      },
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification", "name": "Private Pool"},
+        {"@type": "LocationFeatureSpecification", "name": "Spa Pool"},
+        {"@type": "LocationFeatureSpecification", "name": "Home Theatre"},
+        {"@type": "LocationFeatureSpecification", "name": "Beachfront"}
+      ]
+    }
+  },
+  {
+    "slug": "/villas/rumours-beachfront-villa",
+    "title": "Rumours Beachfront Villa | Muri Lagoon Rarotonga",
+    "metaTitle": "Beachfront Villa - Romantic Luxury on Muri Lagoon",
+    "metaDescription": "2-bedroom beachfront villa with private pool, spa pool & direct lagoon access. From NZ$1800/night. Perfect for couples & honeymoons.",
+    "metaTags": ["beachfront villa", "honeymoon villa", "muri lagoon", "rarotonga accommodation"],
+    "openGraph": {
+      "ogTitle": "Rumours Beachfront Villa",
+      "ogDescription": "Romantic beachfront luxury with private pool & spa on Muri Lagoon.",
+      "ogImage": "/attached_assets/beachfront-villa/beachfront-villa-thumbnail.jpg"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "HotelRoom",
+      "name": "Rumours Beachfront Villa",
+      "description": "These villas set the scene perfectly for a romantic holiday in a top class tropical island luxury setting.",
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "maxValue": 5
+      }
+    }
+  },
+  {
+    "slug": "/villas/rumours-beachside-villa-one",
+    "title": "Beachside Villa One | Rumours Rarotonga",
+    "metaTitle": "Beachside Villa One - Private Pool Villa Near Beach",
+    "metaDescription": "Larger 2-bedroom beachside villa just metres from Muri Lagoon. From NZ$1250/night. Private pool, daily breakfast & VIP service.",
+    "metaTags": ["beachside villa", "private pool villa", "rarotonga budget luxury", "muri accommodation"],
+    "openGraph": {
+      "ogTitle": "Beachside Villa One",
+      "ogDescription": "Spacious private villa metres from Muri Lagoon. Luxury on a budget.",
+      "ogImage": "/attached_assets/beachside-villa-one/Beachside-Villa-one-1.jpeg"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "HotelRoom",
+      "name": "Rumours Beachside Villa One",
+      "description": "Villa One is the larger of our two beachside villas, offering complete privacy and luxury.",
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "maxValue": 5
+      }
+    }
+  },
+  {
+    "slug": "/villas/rumours-beachside-villa-five",
+    "title": "Beachside Villa Five | Rumours Rarotonga",
+    "metaTitle": "Beachside Villa Five - Lagoon View Private Pool Villa",
+    "metaDescription": "2-bedroom villa with limited lagoon views & private pool. From NZ$1250/night. Steps to beach, daily breakfast & VIP transfers included.",
+    "metaTags": ["beachside villa", "lagoon view", "rarotonga villa", "affordable luxury"],
+    "openGraph": {
+      "ogTitle": "Beachside Villa Five",
+      "ogDescription": "Private pool villa with lagoon glimpses. Luxury steps from the beach.",
+      "ogImage": "/attached_assets/beachside-villa-five/beachside-villa-five-1.jpg"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "HotelRoom",
+      "name": "Rumours Beachside Villa Five",
+      "description": "Villa Five is the smaller of our two beachside villas, but does have a limited view of the beach/lagoon.",
+      "occupancy": {
+        "@type": "QuantitativeValue",
+        "maxValue": 5
+      }
+    }
+  },
+  {
+    "slug": "/promotions/packages/early-bird-deals",
+    "title": "Early Bird Deals | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Early Bird Deals - Save on 2026 Rarotonga Villa Stays",
+    "metaDescription": "Book Feb-Mar 2026 for lower rates + bonus inclusions. 3 nights: dinner voucher. 5 nights: + massages. 7 nights: + car rental. Book direct.",
+    "metaTags": ["early bird deal", "rarotonga discount", "villa special", "2026 booking"],
+    "openGraph": {
+      "ogTitle": "Early Bird Deals | Rumours",
+      "ogDescription": "Book ahead for 2026 and receive lower rates plus bonus inclusions.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "Early Bird Deals",
+      "description": "Book a stay in February or March 2026 for lower rates and bonus inclusions"
+    }
+  },
+  {
+    "slug": "/promotions/packages/last-minute-deals",
+    "title": "Last Minute Deals | Rumours Luxury Villas Rarotonga",
+    "metaTitle": "Last Minute Rarotonga Deals - Discounted Luxury Villas",
+    "metaDescription": "Traveling to Cook Islands within the next month? Get discounted rates on luxury villa stays. Check availability & book direct for best prices.",
+    "metaTags": ["last minute deal", "rarotonga discount", "villa special", "urgent booking"],
+    "openGraph": {
+      "ogTitle": "Last Minute Deals | Rumours",
+      "ogDescription": "Discounted rates for bookings within the next month. Grab a deal!",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "Last Minute Deals",
+      "description": "Discounted rates for bookings within the next month"
+    }
+  },
+  {
+    "slug": "/promotions/packages/hawaiian-airlines-package-deal",
+    "title": "Hawaiian Airlines Package | Rumours Rarotonga",
+    "metaTitle": "Hawaiian Airlines Deal - Late Checkout Rarotonga Villa",
+    "metaDescription": "Flying Hawaiian Airlines to Rarotonga? Book direct for complimentary super late checkout on departure day. Email for availability.",
+    "metaTags": ["hawaiian airlines", "late checkout", "rarotonga package", "villa deal"],
+    "openGraph": {
+      "ogTitle": "Hawaiian Airlines Package",
+      "ogDescription": "Free super late checkout for Hawaiian Airlines guests. Book direct.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "Hawaiian Airlines Package Deal",
+      "description": "Complimentary super late checkout for Hawaiian Airlines passengers"
+    }
+  },
+  {
+    "slug": "/promotions/special-occasions/7-night-honeymoon-package",
+    "title": "7 Night Honeymoon Package | Rumours Rarotonga",
+    "metaTitle": "Honeymoon Package Rarotonga - 7 Nights Luxury Villa",
+    "metaDescription": "Celebrate your honeymoon in paradise. 7 nights + car hire + couples massage + dinner voucher + daily breakfast. Private pool villa on Muri Lagoon.",
+    "metaTags": ["honeymoon package", "rarotonga honeymoon", "romantic getaway", "couples package"],
+    "openGraph": {
+      "ogTitle": "7 Night Honeymoon Package",
+      "ogDescription": "The perfect romantic getaway: car hire, spa, dinner & more included.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "7 Night Honeymoon Package",
+      "description": "Perfect romantic getaway with car hire, couples massage, dinner voucher and daily breakfast"
+    }
+  },
+  {
+    "slug": "/promotions/special-occasions/5-night-babymoon-package",
+    "title": "5 Night Babymoon Package | Rumours Rarotonga",
+    "metaTitle": "Babymoon Package Rarotonga - Romantic Pre-Baby Getaway",
+    "metaDescription": "Pamper yourselves before baby arrives. 5 nights + Escape Together spa package + 20% spa discount + daily breakfast. Book direct.",
+    "metaTags": ["babymoon package", "pre-baby holiday", "couples spa", "rarotonga babymoon"],
+    "openGraph": {
+      "ogTitle": "5 Night Babymoon Package",
+      "ogDescription": "Pamper yourselves before the new arrival. Spa package included.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "5 Night Babymoon Package",
+      "description": "Pamper yourselves before the new little person arrives"
+    }
+  },
+  {
+    "slug": "/promotions/special-occasions/7-night-elopement-package",
+    "title": "7 Night Elopement Package | Rumours Rarotonga",
+    "metaTitle": "Elopement Package Rarotonga - Intimate Island Wedding",
+    "metaDescription": "Sneak away and get married in paradise. 7 nights Platinum Villa + Simplicity Wedding Package included. Intimate, romantic, unforgettable.",
+    "metaTags": ["elopement package", "rarotonga wedding", "island wedding", "intimate ceremony"],
+    "openGraph": {
+      "ogTitle": "7 Night Elopement Package",
+      "ogDescription": "Get married in paradise. Wedding package included with Platinum Villa.",
+      "ogImage": "/attached_assets/image_1764238357417.png"
+    },
+    "schemaJSON": {
+      "@context": "https://schema.org",
+      "@type": "Offer",
+      "name": "7 Night Elopement Package",
+      "description": "Sneak away to a beautiful island and get married"
+    }
+  }
+]

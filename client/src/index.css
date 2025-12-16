@@ -1,0 +1,214 @@
+@font-face {
+  font-family: 'Butler';
+  src: url('/fonts/Butler-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./styles/tokens.css";
+@import "./styles/bold-nav.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text-main);
+  
+  --color-primary: var(--color-primary);
+  --color-primary-foreground: var(--color-bg);
+  
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-text-main);
+  
+  --color-muted: var(--color-primary-soft);
+  --color-muted-foreground: var(--color-text-muted);
+  
+  --color-accent: var(--color-primary-soft);
+  --color-accent-foreground: var(--color-deep-teal);
+  
+  --color-destructive: var(--color-destructive);
+  --color-destructive-foreground: var(--color-destructive-foreground);
+  
+  --color-border: var(--color-border);
+  --color-input: var(--color-border);
+  --color-ring: var(--color-primary);
+  
+  /* Theme-aware brand colors */
+  --color-surface: var(--color-surface);
+  --color-surface-alt: var(--color-surface-alt);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-card: var(--color-card-bg);
+  --color-card-foreground: var(--color-text-main);
+  
+  /* Brand colors */
+  --color-deep-teal: var(--color-deep-teal);
+  --color-sand: var(--color-sand-gold);
+  --color-cream: var(--color-cream);
+  --color-rich-teal: var(--color-rich-teal);
+  
+  /* Hero/Accent */
+  --color-hero: var(--color-hero-bg);
+  --color-hero-foreground: var(--color-hero-text);
+  
+  /* Map tokens to Tailwind Theme - UPDATED FONTS */
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Butler', serif;
+  
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-medium;
+    line-height: 1.1; /* Tighter line height for headings globally */
+  }
+  h1 {
+    line-height: 0.95; /* Extra tight for Hero/H1 */
+  }
+  p {
+    line-height: 1.7; /* Relaxed for readability */
+  }
+}
+
+@layer utilities {
+  /* Client-First Core Classes */
+  .page-wrapper {
+    @apply relative w-full overflow-hidden;
+  }
+  
+  .main-wrapper {
+    @apply relative w-full;
+  }
+  
+  .padding-global {
+    @apply px-4 md:px-8 lg:px-12;
+  }
+  
+  .container-large {
+    @apply w-full max-w-[80rem] mx-auto;
+  }
+  
+  .container-medium {
+    @apply w-full max-w-[64rem] mx-auto;
+  }
+  
+  .container-small {
+    @apply w-full max-w-[48rem] mx-auto;
+  }
+  
+  .padding-section-small {
+    @apply py-12;
+  }
+  
+  .padding-section-medium {
+    @apply py-16 md:py-24;
+  }
+  
+  .padding-section-large {
+    @apply py-[75px] lg:py-32;
+  }
+
+  /* Typography Utilities */
+  .heading-style-h1 {
+    @apply text-5xl md:text-7xl lg:text-8xl font-serif font-medium leading-[0.95];
+  }
+  
+  .heading-style-h2 {
+    @apply font-serif font-medium leading-none tracking-tight;
+    font-size: clamp(2.375rem, 1.5rem + 2.5vw, 3.75rem);
+  }
+  
+  .heading-style-h3 {
+    @apply text-3xl md:text-4xl font-serif font-medium;
+  }
+  
+  .heading-style-h4 {
+    @apply text-2xl md:text-3xl font-serif font-medium;
+  }
+  
+  .text-style-body {
+    @apply font-sans text-base md:text-lg leading-relaxed;
+  }
+
+  .text-balance { text-wrap: balance; }
+
+  /* Staggering Button Styles */
+  .btn-animate-chars {
+    cursor: pointer;
+    border-radius: 9999px; /* Rounded full for pill shape */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1em 2em;
+    font-size: 0.875rem; /* text-sm */
+    line-height: 1;
+    text-decoration: none;
+    position: relative;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--color-text-main);
+    overflow: hidden; /* Ensure hover bg effect stays contained */
+  }
+
+  .btn-animate-chars__text {
+    white-space: nowrap;
+    line-height: 1.3;
+    position: relative;
+    z-index: 10; /* Above background */
+  }
+
+  /* Characters */
+  .btn-animate-chars [data-button-animate-chars] {
+    overflow: hidden;
+    position: relative;
+    display: inline-block;
+  }
+
+  .btn-animate-chars [data-button-animate-chars] span {
+    display: inline-block;
+    position: relative;
+    text-shadow: 0px 1.3em currentColor;
+    transform: translateY(0em) rotate(0.001deg);
+    transition: transform 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+  }
+
+  .btn-animate-chars:hover [data-button-animate-chars] span {
+    transform: translateY(-1.3em) rotate(0.001deg);
+  }
+
+  /* Background */
+  .btn-animate-chars__bg {
+    background-color: var(--color-surface);
+    border-radius: 9999px;
+    position: absolute;
+    inset: 0;
+    transition: inset 0.6s cubic-bezier(0.625, 0.05, 0, 1);
+    z-index: 0;
+  }
+
+  .btn-animate-chars:hover .btn-animate-chars__bg {
+    inset: 3px; /* Creates the border effect on hover */
+  }
+  
+  /* Dark variant for specific contexts */
+  .btn-animate-chars.dark-btn {
+     color: white;
+  }
+  .btn-animate-chars.dark-btn .btn-animate-chars__bg {
+    background-color: var(--color-deep-teal);
+  }
+}

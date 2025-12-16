@@ -1,0 +1,112 @@
+:root {
+  /* 
+   * 2. DISEÑO: PALETA DE COLORES 
+   * Based on "Dark Ocean" palette from previous steps
+   */
+  --color-deep-teal: #002D37;
+  --color-rich-teal: #186663;
+  --color-soft-mist: #A6B5B4;
+  --color-warm-earth: #8C7361;
+  --color-sand-gold: #D2AF94;
+  --color-cream: #F9F7F2;
+  --color-white: #ffffff;
+  --color-black: #0f0f0f;
+
+  /* Semantic Mapping */
+  --color-primary: var(--color-rich-teal);
+  --color-primary-soft: var(--color-soft-mist);
+  --color-secondary: var(--color-sand-gold);
+  
+  --color-bg: var(--color-cream);
+  --color-surface: var(--color-white);
+  --color-surface-alt: #EAE7E2;
+  --color-surface-elevated: var(--color-white);
+  
+  --color-text-main: var(--color-deep-teal);
+  --color-text-muted: var(--color-warm-earth);
+  --color-text-inverse: var(--color-cream);
+  --color-border: var(--color-sand-gold);
+  
+  /* Card colors */
+  --color-card-bg: var(--color-white);
+  --color-card-border: rgba(0,0,0,0.05);
+  
+  /* Hero/Accent sections */
+  --color-hero-bg: var(--color-deep-teal);
+  --color-hero-text: var(--color-cream);
+  --color-accent-section: var(--color-deep-teal);
+
+  /* 3. SISTEMA DE ESCALADO Y RESPONSIVIDAD (CLAMP) */
+  --size-unit: 16;
+  --size-container-ideal: 1440;
+  --size-container-min: 360px;
+  --size-container-max: 1440px;
+  
+  /* Fluid container width */
+  --size-container: clamp(360px, 100vw, 1440px);
+  
+  /* Typography Scale */
+  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+  --text-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
+  --text-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
+  --text-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --text-3xl: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --text-4xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --text-5xl: clamp(3rem, 2.5rem + 3vw, 5rem);
+
+  /* Spacing Scale */
+  --space-xs: clamp(0.25rem, 0.2rem + 0.25vw, 0.5rem);
+  --space-sm: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+  --space-md: clamp(1rem, 0.8rem + 1vw, 2rem);
+  --space-lg: clamp(2rem, 1.6rem + 2vw, 4rem);
+  --space-xl: clamp(4rem, 3.2rem + 4vw, 8rem);
+
+  /* Layout Containers */
+  --container-large: 100%;
+  --container-medium: 90%;
+  --container-small: 80%;
+  --container-max-width: 1440px;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+
+  /* Shadows */
+  --shadow-soft: 0 12px 40px rgba(0,0,0,0.05);
+  --shadow-card: 0 4px 20px rgba(0,0,0,0.03);
+}
+
+/* Dark Mode Overrides */
+.dark {
+  --color-bg: #001a20;
+  --color-surface: #002D37;
+  --color-surface-alt: #00222a;
+  --color-surface-elevated: #003845;
+  
+  --color-text-main: var(--color-cream);
+  --color-text-muted: var(--color-soft-mist);
+  --color-text-inverse: var(--color-deep-teal);
+  
+  --color-primary: var(--color-sand-gold);
+  --color-primary-soft: rgba(210, 175, 148, 0.2);
+  --color-border: rgba(210, 175, 148, 0.3);
+  
+  /* Card colors for dark */
+  --color-card-bg: #002D37;
+  --color-card-border: rgba(210, 175, 148, 0.1);
+  
+  /* Hero sections remain dark in both modes */
+  --color-hero-bg: #001a20;
+  --color-hero-text: var(--color-cream);
+  --color-accent-section: #001a20;
+  
+  --shadow-soft: 0 12px 40px rgba(0,0,0,0.5);
+  --shadow-card: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* Utility classes based on tokens */
+.text-balance { text-wrap: balance; }
+.text-pretty { text-wrap: pretty; }

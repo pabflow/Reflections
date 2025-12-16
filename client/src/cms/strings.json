@@ -1,0 +1,17 @@
+{
+  "en": {
+    "hero": {
+      "title": "Rumours Luxury Villas",
+      "subtitle": "Welcome to Paradise",
+      "cta": "Discover More"
+    },
+    "footer": {
+      "description": "Experience the pinnacle of luxury in Rarotonga.",
+      "contact": "Contact Us"
+    },
+    "buttons": {
+      "book": "Book Now",
+      "view": "View Details"
+    }
+  }
+}

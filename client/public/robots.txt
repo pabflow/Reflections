@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rumours-rarotonga.com/sitemap.xml
+
+# Block admin pages from search engines
+Disallow: /seo-dashboard
+Disallow: /redirects-dashboard

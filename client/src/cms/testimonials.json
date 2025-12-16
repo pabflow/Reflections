@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Michael Chen",
+    "location": "New York, USA",
+    "role": "Guest",
+    "image": "/attached_assets/stock_images/fine_dining_tropical_bfbba197.jpg",
+    "text": "From the infinity pool to the fine dining, everything was world class. Truly one of the best stays I've ever had."
+  },
+  {
+    "id": "2",
+    "name": "Sarah Jenkins",
+    "location": "London, UK",
+    "role": "Honeymooner",
+    "image": "/attached_assets/image_1764238329234.png",
+    "text": "The privacy of the villas is unmatched. We felt like the only people on the island."
+  }
+]

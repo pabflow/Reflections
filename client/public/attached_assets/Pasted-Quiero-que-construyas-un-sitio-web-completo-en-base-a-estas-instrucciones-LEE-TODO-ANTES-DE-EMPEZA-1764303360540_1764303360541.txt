@@ -1,0 +1,259 @@
+Quiero que construyas un sitio web completo en base a estas instrucciones. 
+LEE TODO ANTES DE EMPEZAR Y LUEGO CONFIRMA QUE ENTENDISTE EL SISTISMA.
+
+────────────────────────
+[1. CONTEXTO DEL PROYECTO]
+────────────────────────
+- El sitio será para: {{BRAND_NAME}}.
+- Objetivo: {{OBJETIVO_PRINCIPAL_DEL_SITIO}} (ej: generar leads, vender productos, mostrar portfolio).
+- Quiero una arquitectura limpia, escalable y basada en componentes, como si fuera un design system.
+
+Tecnología:
+- Usa un stack moderno (ej: React + Vite o Next.js).
+- Organiza el código en carpetas claras: components/, layouts/, styles/, data/, seo/, cms/, utils/.
+- Instala y configura:
+  - GSAP (incluyendo ScrollTrigger).
+  - Lenis (smooth scroll en páginas indicadas).
+  - Three.js (solo para secciones específicas).
+- Construcción: modular, documentación clara y componentes reutilizables.
+
+────────────────────────
+[2. DISEÑO: TIPOGRAFÍA Y COLORES]
+────────────────────────
+TIPOGRAFÍA:
+- Fuente principal: {{PRIMARY_FONT_FAMILY}}.
+- Fuente secundaria (opcional): {{SECONDARY_FONT_FAMILY}}.
+- Usa buenas prácticas de fallbacks:
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+PALETA DE COLORES (CSS variables en tokens.css):
+:root {
+  --color-primary: {{PRIMARY_COLOR_HEX}};
+  --color-primary-soft: {{PRIMARY_SOFT_COLOR_HEX}};
+  --color-bg: {{BACKGROUND_COLOR_HEX}};
+  --color-surface: {{SURFACE_COLOR_HEX}};
+  --color-text-main: {{TEXT_MAIN_COLOR_HEX}};
+  --color-text-muted: {{TEXT_MUTED_COLOR_HEX}};
+  --color-border: {{BORDER_COLOR_HEX}};
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --shadow-soft: 0 12px 40px rgba(0,0,0,0.35);
+}
+
+────────────────────────
+[3. SISTEMA DE ESCALADO Y RESPONSIVIDAD (CLAMP)]
+────────────────────────
+Quiero un sistema responsive fluido con calc/clamp.
+
+:root {
+  --size-unit: 16;
+  --size-container-ideal: 1440;
+  --size-container-min: 360px;
+  --size-container-max: 1440px;
+  --size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+  --size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+
+  --container-large: var(--size-container);
+  --container-medium: calc(var(--size-container) * 0.85);
+  --container-small: calc(var(--size-container) * 0.7);
+
+  --text-xs: calc(var(--size-font) * 0.75);
+  --text-sm: calc(var(--size-font) * 0.875);
+  --text-base: var(--size-font);
+  --text-lg: calc(var(--size-font) * 1.125);
+  --text-xl: calc(var(--size-font) * 1.25);
+  --text-2xl: calc(var(--size-font) * 1.5);
+  --text-3xl: calc(var(--size-font) * 2);
+}
+
+Todo el sitio debe ser mobile-first y usar flex/grid inteligentemente, reduciendo media queries al mínimo necesario.
+
+────────────────────────
+[4. ACCESIBILIDAD COMPLETA (WCAG AA+)]
+────────────────────────
+- HTML semántico correcto.
+- Contraste AA mínimo.
+- "Skip to content" visible al enfocarse.
+- Focus visible y consistente en todos los elementos interactivos.
+- Labels accesibles en todos los formularios.
+- aria-live para errores y feedback.
+- Todas las imágenes con alt ("" si decorativa).
+- Soporte a prefers-reduced-motion (limitar animaciones GSAP/Lenis/Three.js si el usuario lo solicita).
+- Navegación por teclado sin bloqueos.
+- Jerarquía correcta de headings (H1 > H2 > H3).
+
+────────────────────────
+[5. ANIMACIONES (GSAP / LENIS / THREE.JS)]
+────────────────────────
+GSAP:
+- Archivo central de inicialización.
+- ScrollTrigger aplicado solo donde aporte valor.
+- Código comentado para entender cada timeline.
+- No bloquear LCP ni la carga principal.
+
+Lenis:
+- Implementar smooth scroll.
+- Integración estable con ScrollTrigger (refrescar correctamente).
+
+Three.js:
+- Usar únicamente en secciones determinadas (hero, background animado, etc.).
+- Código separado en componentes dedicados.
+- Fallback si WebGL no está disponible.
+- Cuidado con performance.
+
+────────────────────────
+[6. CMS SIMPLIFICADO (DATA-DRIVEN)]
+────────────────────────
+Crear carpeta cms/ o data/ con:
+- blogPosts.json  
+- testimonials.json  
+
+Blog:
+- List view en /blog  
+- Detail view en /blog/[slug]  
+- Filtros por categoría/tag  
+
+Testimonials:
+- Componente reutilizable que consuma testimonials.json  
+
+Preparar futura migración a CMS real.
+
+────────────────────────
+[7. SEO MASTER TABLE (TITLE, META, TAGS, SCHEMA)]
+────────────────────────
+Crear archivo:
+- seo/seoConfig.json
+
+Estructura por cada URL:
+{
+  "slug": "/about",
+  "title": "Title",
+  "metaTitle": "",
+  "metaDescription": "",
+  "metaTags": ["keyword1", "keyword2"],
+  "openGraph": { "ogTitle": "", "ogDescription": "", "ogImage": "" },
+  "schemaJSON": { ...JSON-LD... }
+}
+
+Crear:
+- Componente <SEO> que setee title, meta tags, OG y schema.
+- Página /seo-dashboard:
+  - Tabla con columnas: URL | Title | Meta Description | Tags | Schema.
+
+────────────────────────
+[8. 301 REDIRECTS DASHBOARD]
+────────────────────────
+Crear archivo:
+- seo/redirects301.json
+
+Estructura:
+{ "from": "/old", "to": "/new", "note": "motivo" }
+
+Crear página /redirects-dashboard:
+- Tabla: From | To | Note
+- Comentarios en código explicando:
+  - Cómo exportarlo a _redirects (Netlify)
+  - Cómo exportarlo a vercel.json
+  - Cómo integrarlo en Nginx/Apache
+- Código preparado para generar archivo de redirects.
+
+────────────────────────
+[9. SITEMAP Y LAYOUT]
+────────────────────────
+Más adelante te daré el Sitemap detallado.
+Prepárate para:
+- Layout principal (header, footer, skip-link, SEO, etc.)
+- PageLayout con containers escalables.
+- Secciones reutilizables: hero, features, pricing, testimonials, blog, contacto, etc.
+- Conectar cada página a seoConfig.json.
+
+────────────────────────
+[10. BUENAS PRÁCTICAS DE CÓDIGO]
+────────────────────────
+- Código limpio, comentado, modular.
+- Hooks/helpers para lógicas repetidas.
+- Componentes bien nombrados.
+- README explicando:
+  - Tokens de diseño
+  - Cómo funcionan SEO y redirects
+  - Cómo editar CMS
+  - Configuración de GSAP/Lenis/Three.js
+
+────────────────────────
+[11. EXTRA #1 — MODO OSCURO / CLARO]
+────────────────────────
+Deja preparado:
+- :root (modo claro)
+- .theme-dark (modo oscuro)
+Duplicar variables de color.
+Agregar botón de toggle.
+Persistir la selección en localStorage.
+
+────────────────────────
+[12. EXTRA #2 — PERFORMANCE]
+────────────────────────
+- Lazy-load de imágenes.
+- Lazy-load de Three.js.
+- Dynamic imports para secciones pesadas.
+- font-display: swap.
+- Preload de la fuente principal.
+- Optimización para buen LCP.
+
+────────────────────────
+[13. EXTRA #3 — ANALYTICS & TRACKING]
+────────────────────────
+- Preparar un hook `useAnalytics()`.
+- Dejar espacios con data-attributes listos: data-track="cta-primary", etc.
+- No integrar GA directamente aún, solo dejar el sistema preparado.
+
+────────────────────────
+[14. EXTRA #4 — ESTADOS (LOADING, ERROR)]
+────────────────────────
+Crear componentes:
+- <LoadingState />
+- <ErrorState />
+
+Para blog, testimonials y cualquier data-source futuro.
+
+────────────────────────
+[15. EXTRA #5 — INTERNACIONALIZACIÓN FUTURA]
+────────────────────────
+Organizar textos en:
+- strings.json o similar
+
+Agrupar:
+{
+  "hero": { "title": "", "subtitle": "" },
+  "footer": { ... },
+  "buttons": { ... }
+}
+
+────────────────────────
+[16. EXTRA #6 — CHECKLIST DE ACCESIBILIDAD Y SEO]
+────────────────────────
+Agregar al README:
+- Checklist WCAG (contrast, headings, labels, focus).
+- Checklist SEO (title único, meta description, H1 único, OG, schema, etc.).
+
+────────────────────────
+[17. EXTRA #7 — LAYOUT-SYSTEM (CONTAINER / GRID)]
+────────────────────────
+Crear componentes globales:
+- <Container size="large|medium|small">
+- <Section spacing="xl|lg|md|sm">
+- <Grid cols="2|3|4">
+Todos usando tokens:
+--container-large
+--container-medium
+--container-small
+--text-base, etc.
+
+────────────────────────
+
+Cuando termines la primera versión del proyecto, descríbeme:
+- Estructura de carpetas
+- Archivos principales
+- Cómo usar tokens
+- Cómo manejar SEO/Redirects
+- Cómo editar el CMS
