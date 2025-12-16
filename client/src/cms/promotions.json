@@ -1,67 +1,32 @@
 [
   {
-    "id": "early-bird",
-    "slug": "early-bird-deals",
-    "title": "Early Bird Deals",
+    "id": "2025-special-rates",
+    "slug": "2025-special-rates",
+    "title": "2025 Special Rates!",
     "category": "packages",
-    "short_description": "Book a stay in February or March 2026 for lower rates and gain bonus inclusions!",
-    "description": "Book a stay in February or March 2026 for lower rates and gain bonus inclusions! More inclusions with longer stays:\n\n~ 3 nights – $100 dinner voucher\n~ 5 nights – $100 dinner voucher + 2x complimentary massages\n~ 7 nights – $100 dinner voucher + 2x massages + complimentary car rental\n\nAll standard inclusions still apply:\n– Complimentary airport transfers\n– Welcome gift basket\n– Daily continental breakfasts\n– Free use of Beachware (Kayaks, snorkels, flippers etc.)\n\n(For direct bookings only, cannot be combined with any other specials)",
-    "image": "/images/promotions/early-bird.jpg",
-    "booking_link": "https://bookdirect.prenohq.com/inst/#home?propertyId=881IH4FWjMFAE8LFaziTCcqy51klgX1osiSqQycAr9F3gIDajUwNzAxMSI=&JDRN=Y",
-    "booking_code": "Early Bird Inclusions"
+    "short_description": "Lowered rates for 2025! Base rate reduced from $1,500 to $1,200 per night.",
+    "description": "LOWERED RATES – Special base rates for 2025!\n\nBase rate reduced from $1,500 to $1,200 per night.\n\nBase rate is for 2 guests, extra guest rate of $100 per night per guest applies.\n\nFor direct bookings in Reflections villas only.",
+    "image": "/attached_assets/Villa/reflections-image-1.webp",
+    "booking_link": "https://bookdirect.prenohq.com/properties/reflections-on-rarotonga"
   },
   {
-    "id": "last-minute",
-    "slug": "last-minute-deals",
-    "title": "Last Minute Deals",
+    "id": "february-special",
+    "slug": "february-special",
+    "title": "February Special",
     "category": "packages",
-    "short_description": "Booking a trip to the Cook Islands within the next month? Get discounted rates!",
-    "description": "Booking a trip to the Cook Islands within the next month?\nGet discounted rates when booking through our website!\nCheck our last minute rates and availability!",
-    "image": "/images/promotions/last-minute.jpg",
-    "booking_link": "https://bookdirect.prenohq.com/inst/#home?propertyId=881IH4FWjMFAE8LFaziTCcqy51klgX1osiSqQycAr9F3gIDajUwNzAxMSI=&JDRN=Y"
+    "short_description": "Limited time only! 20% discounted special rate for February 2026.",
+    "description": "February 2026 – 20% discounted Special rate!\n\nLimited time only.\n\nFor direct bookings in Reflections villas only. Cannot be combined with other specials.",
+    "image": "/attached_assets/Villa/reflections-image-5.webp",
+    "booking_link": "https://bookdirect.prenohq.com/properties/reflections-on-rarotonga"
   },
   {
-    "id": "hawaiian",
-    "slug": "hawaiian-airlines-package-deal",
-    "title": "Hawaiian Airlines Package Deal",
+    "id": "stay-7-pay-6",
+    "slug": "stay-7-pay-6",
+    "title": "Stay 7 Pay 6 Deal",
     "category": "packages",
-    "short_description": "Arriving and Departing with Hawaiian Airlines? Receive complimentary super late check out.",
-    "description": "Arriving and Departing with Hawaiian Airlines?\nBOOK DIRECT to receive complimentary super late check out for your departing flight.\nEmail now for more information and availability.",
-    "image": "/images/promotions/hawaiian.jpg",
-    "email": "info@rumours-rarotonga.com"
-  },
-  {
-    "id": "honeymoon",
-    "slug": "7-night-honeymoon-package",
-    "title": "7 Night Honeymoon Package",
-    "category": "special-occasions",
-    "short_description": "Perfect for a romantic getaway to celebrate the start of your adventure together!",
-    "description": "Our villas each have a private pool, beach access and are perfect for a romantic getaway to celebrate the start of your adventure together!\n\nBook direct with us in any villa category for 7 nights or more for your honeymoon and receive:\n~ 7 nights accommodation for two adults in an award winning private villa\n~ Airport transfers for arrival and departure\n~ Arrival gift basket of goodies including snacks and bubbly\n~ Daily continental breakfast platter\n~ Complimentary 5 day car hire (conditions apply)\n~ Dinner voucher for a romantic night out\n~ Complimentary couples massage at our Award Winning Waterfall Spa facility\n~ 20% discount off any other spa treatment at our spa\n\nNot available in conjunction with any other special.\nDirect bookings only.",
-    "image": "/images/promotions/honeymoon.jpg",
-    "booking_link": "https://rumours-rarotonga.com/Book",
-    "booking_code": "Honeymoon Package"
-  },
-  {
-    "id": "babymoon",
-    "slug": "5-night-babymoon-package",
-    "title": "5 Night Babymoon Package",
-    "category": "special-occasions",
-    "short_description": "Pamper yourselves before the new little person arrives.",
-    "description": "Pamper yourselves before the new little person arrives.\n\nBook direct with us in any villa category for 5 nights or more and receive:\n~ Private car transfers for arrival and departure\n~ Babymoon gift basket of goodies\n~ Daily tropical breakfast platter\n~ Complimentary “Escape together” spa package in our Award Winning Waterfall Spa facility\n~ 20% discount off all other spa treatments at our spa\n\nNot available in conjunction with any other special.\nDirect bookings only.",
-    "image": "/images/promotions/babymoon.jpg",
-    "booking_link": "https://rumours-rarotonga.com/Book",
-    "booking_code": "Babymoon Package"
-  },
-  {
-    "id": "elopement",
-    "slug": "7-night-elopement-package",
-    "title": "7 Night Elopement Package",
-    "category": "special-occasions",
-    "short_description": "Looking to sneak away to a beautiful island and get married?",
-    "description": "Looking to sneak away to a beautiful island and get married?\n\nBook our Beachfront Platinum Villa for 7 nights or more directly with us and receive our Simplicity Wedding Package inclusions for no extra charge.\n\nElopement package available when booking at full rate only.\nNot available in conjunction with any other specials.\nDirect bookings only.",
-    "image": "/images/promotions/elopement.jpg",
-    "booking_link": "https://rumours-rarotonga.com/Book",
-    "email": "info@rumours-rarotonga.com",
-    "booking_code": "Elopement Package"
+    "short_description": "Valid January to July 2026. Stay 7 nights, only pay 6 – 7th night free!",
+    "description": "Stay 7 nights, only pay 6 – 7th night free!\n\nValid January to July 2026.\n\nFor direct bookings in Reflections villas only. Cannot be combined with other specials.",
+    "image": "/attached_assets/Villa/reflections-image-8.webp",
+    "booking_link": "https://bookdirect.prenohq.com/properties/reflections-on-rarotonga"
   }
 ]
