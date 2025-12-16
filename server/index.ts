@@ -1,9 +1,13 @@
 import express, { type Request, Response, NextFunction } from "express";
+import compression from "compression";
 import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
 
 const app = express();
+
+// Enable compression for all requests (development and production)
+app.use(compression());
 const httpServer = createServer(app);
 
 declare module "http" {
